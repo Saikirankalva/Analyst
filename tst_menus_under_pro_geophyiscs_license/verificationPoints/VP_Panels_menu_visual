@@ -1,0 +1,1219 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<VerificationPoint type="Visual" version="5">
+    <Description />
+    <Verification object="mainDialog_InSight_IMain">
+        <visual>
+            <ui version="1.0">
+                <execution>
+                    <state>
+                        <element id="199538d5799" class="QMenu">
+                            <image type="PNG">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bM/SiLbe6mSYk/+Uxx1NV7Kyyyiaqd5A/ZNplg4qRITQfSbL4mhLRhPNrkakx6vlbdXsljBUxcb0mmYpae4mZd1dL50QR7uNU000R7wmK/u18rZqbksYqtf+48vDSCa7iaO7AUMVZunzIdpQxf/pAwE8zEkfPCAwS4EkEFMgAMQUCAAxBQJATIEAEFMggNv+ef/169c3HR88MK9evep+vm1Mh3sC4Gxw0gcCQEyBABBTIADEFAgAMQUCQEyBABBTIADEFAgAMQUCQEyBAHYtJ9HVJspXhjq9+YmNkpKU3SbptsODubyq443KeoKGnWfTrp6E11evCru5JGVzMKOSU+CQ3OukT77KVNW5hLNLUmpr6UQhE3Bn7ndtOqyxmCmGOFo6nnaDyVQrmSlJuZGkNGQwRemcmV4czB3a/AvgEo5wC5Uthpip26iU6itxTepq5EtSroKd68oG5UpDsmMal1bMlp6Mb8W17+Rorellc9+Yaq1niiFm6za2AUkTkC9JeYJm5huWocqVhmwLV54oPdm+oTCtswQu534xHdbSW72NUtkKiOeVpOzv59qiqutrJs6UnowVcFXuqgRcwL1iGk/0ntRMMcS0bqNSSmnylVfJdDVXknIrK0tDnio9qW1V2avX9X5q9q693055TlfdNJQthpjUbWxpahUOojpfknIja0tDzpee7LvP6PSKBZwNakiB44IaUkASiCkQAGIKBICYAgEgpkAAfdWTeFcFwAFBNIEA3lZKfffdd/c+DACW+H/wU809bVVlPwAAAABJRU5ErkJggg==</image>
+                            <superclass>
+                                <class>QWidget</class>
+                                <class>QObject</class>
+                            </superclass>
+                            <abstractProperties>
+                                <visual isTopLevel="1" />
+                                <geometry isRelative="0">
+                                    <x>290</x>
+                                    <y>43</y>
+                                    <height>398</height>
+                                    <width>226</width>
+                                </geometry>
+                            </abstractProperties>
+                            <properties>
+                                <property name="statusTip" />
+                                <property name="whatsThis" />
+                                <property name="enabled">
+                                    <string>true</string>
+                                </property>
+                                <property name="title">
+                                    <string>Panels</string>
+                                </property>
+                                <property name="focusPolicy">
+                                    <string>0</string>
+                                </property>
+                                <property name="tearOffEnabled">
+                                    <string>false</string>
+                                </property>
+                                <property name="isActiveWindow">
+                                    <string>true</string>
+                                </property>
+                                <property name="autoFillBackground">
+                                    <string>false</string>
+                                </property>
+                                <property name="maximized">
+                                    <string>false</string>
+                                </property>
+                                <property name="toolTipDuration">
+                                    <string>-1</string>
+                                </property>
+                                <property name="fullScreen">
+                                    <string>false</string>
+                                </property>
+                                <property name="minimized">
+                                    <string>false</string>
+                                </property>
+                                <property name="windowOpacity">
+                                    <string>1</string>
+                                </property>
+                                <property name="toolTip" />
+                                <property name="separatorsCollapsible">
+                                    <string>true</string>
+                                </property>
+                                <property name="toolTipsVisible">
+                                    <string>false</string>
+                                </property>
+                                <property name="focus">
+                                    <string>false</string>
+                                </property>
+                                <property name="styleSheet" />
+                                <property name="windowTitle" />
+                                <property name="layoutDirection">
+                                    <string>0</string>
+                                </property>
+                                <property name="tabletTracking">
+                                    <string>false</string>
+                                </property>
+                                <property name="windowModality">
+                                    <string>0</string>
+                                </property>
+                                <property name="windowFilePath" />
+                                <property name="accessibleDescription" />
+                                <property name="windowIconText" />
+                            </properties>
+                            <identifyingProperties>
+                                <property name="accessibleName" />
+                                <property name="objectName">
+                                    <string>panels_menu_</string>
+                                </property>
+                            </identifyingProperties>
+                            <children>
+                                <element id="199538d579a" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>46</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>2D Cross Plot</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>2D Cross Plot</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>2D Cross Plot</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d579b" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>68</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>2D Profile Viewer</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>2D Profile Viewer</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>2D Profile Viewer</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d579c" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>90</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Console</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Console</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Console</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d579d" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>112</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Controls</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Controls</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Controls</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d579e" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>134</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Data Colours</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Data Colours</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Data Colours</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d579f" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>156</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Decay Curves</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Decay Curves</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Decay Curves</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a0" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>178</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Drillhole Monitoring</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Drillhole Monitoring</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Drillhole Monitoring</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a1" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>200</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Geoscience INTEGRATOR</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Geoscience INTEGRATOR</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Geoscience INTEGRATOR</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a2" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>222</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>ioGAS</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>ioGAS</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>ioGAS</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a3" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>244</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Objects</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Objects</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Objects</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a4" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>266</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Survey Designer</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Survey Designer</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Survey Designer</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a5" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>288</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Visual Parameters</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Visual Parameters</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Visual Parameters</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a6" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>310</y>
+                                            <height>9</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip" />
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text" />
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText" />
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a7" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>319</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Viewport</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Viewport</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Viewport</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a8" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>341</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Add Viewport (max 8)</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Add Viewport (max 8)</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Add Viewport (max 8)</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57a9" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>363</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Add Map Viewport (max 8)</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Add Map Viewport (max 8)</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Add Map Viewport (max 8)</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57aa" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>385</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Add Spherical Viewport (max 8)</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Add Spherical Viewport (max 8)</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Add Spherical Viewport (max 8)</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57ab" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>407</y>
+                                            <height>9</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip" />
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text" />
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText" />
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                                <element id="199538d57ac" class="QAction">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>293</x>
+                                            <y>416</y>
+                                            <height>22</height>
+                                            <width>219</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="shortcutContext">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="checked">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTip">
+                                            <string>Dock All Panels</string>
+                                        </property>
+                                        <property name="autoRepeat">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="text">
+                                            <string>Dock All Panels</string>
+                                        </property>
+                                        <property name="iconVisibleInMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="priority">
+                                            <string>128</string>
+                                        </property>
+                                        <property name="iconText">
+                                            <string>Dock All Panels</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="menuRole">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="shortcutVisibleInContextMenu">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="checkable">
+                                            <string>false</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                </element>
+                            </children>
+                        </element>
+                    </state>
+                </execution>
+            </ui>
+            <check type="identifying">
+                <PropertyVerification element-id="199538d57aa">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57ab">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57ac">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="content">
+                <PropertyVerification element-id="199538d5799">
+                    <VerifyProperty name="enabled" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57aa">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57ab">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57ac">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="geometry" />
+            <check type="screenshot">
+                <PropertyVerification element-id="199538d5799">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="199538d57aa" />
+                <PropertyVerification element-id="199538d57ab" />
+                <PropertyVerification element-id="199538d57ac" />
+            </check>
+            <check type="subtree" />
+        </visual>
+    </Verification>
+</VerificationPoint>

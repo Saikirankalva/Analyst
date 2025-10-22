@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<VerificationPoint version="5" type="Visual">
+    <Description />
+    <Verification object="mainDialog_camera_dock_InSight_IDockWidget">
+        <visual>
+            <ui version="1.0">
+                <execution>
+                    <state>
+                        <element id="19a0c60e5db" class="InSight::IDockWidgetViewport">
+                            <image type="PNG">iVBORw0KGgoAAAANSUhEUgAABFUAAAI6CAIAAABpc+ApAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAgAElEQVR4nOzdeXzM1/rA8TOTTDYJ2RM7IQkSe6xFVW4tSQgVVEst1QXV+qmtqVJVIRRFXbS2eylC9VJBLLGThEgsCYkQu6ySiMg2yczvj+mdm2YzIyGT5vN+9Y+Z8z3f55xE/8jzOuc8R3L48GEBAAAAAEJ06dKlWEtYWNjfKZS+EKJf0IWXexkAAADA38bh/p1LbXdwcNA2VHx8vG6Gkmr7DgAAAABUU+Q/AAAAAP6eYmNjU1JSiraQ/wAAAACo9goKCmJiYk6fPn3y5MmoqKjCwsKYmJjPP/88LS2taDf9qpofAAAAgGrK0dGxWEtcXFzFg7xcqKioqI0bNwYHB+fk5KhavL29x40bN23atJUrVzo7OxftXCT/sesa4SM+XRN6QQghrPwm9xfHb/fvo255Nf4yKAAAAABoKj8/f9GiRdu3b1coFEIIU1PT/v37N27cuGfPntOmTVu+fPnGjRtNTU19fX1lMpnqlSL5T1JckOg/2C70QpIQdo79xe1Pb4T63qiSHwQAAACATiu6SlPWSo5WQbQNlZeX99FHH4WEhKi+mpqa/vDDD+np6a6url988cXy5cs3b968b98+IUR8fPz69euNjIzEX/e/Pdl7Q6xzsfJNeiJsLMWNsAvqxRm7rhGfdnIQQoi0f6771VcUbbdcNf/gFmHlN7nLzd/SPvexvC2avW0thBBH96weFiXE/969PXX+wS12XSN8RFBqp0ktbk+dH+bk08nBWhyZ1yn+zPYOx5+83G8NAAAAwOuhzk/UH15i51ul8PX1VSc/Qoj+/funp6e3bNnyiy++WLly5cmTJ1XJjxDi/PnzX3/99bJly0Sx8z8XktMdXKyEeDLWpdnt6INCqH4kp92fWq6av3qLUG1X67p3Tdpt6+athBAuzW7HpHu6ii1RVo4iba8Qwtoibt3qYUlCuHpkDPUYG3XL89NOt/es7hAlOvd5/8gIpy0nhbDu5HhqtXmAEEKI3y72Z/8bAAAAAC1JJJKiXxs3bqxe+YmOjr53716pnf9a/yDq1tGhzceKJ07Wtw9ECWEnhBDCzrKZaPbjvCk//tnpdisReiCmk5OdEDbpB06mfd7bSaRYNktNuyAsRertvUnqUJ2cWlo2S734aZQQQlyIvh3/afOxJ9NE6sWlUZX/8wMAAAB4DYrtfHvpzW8V9P3336ekpJw/f14I4e3t3bNnT9XKT1RUlIWFRVBQkLpn9+7dFy5cqPpcrP7bzQMxnZxcHfun3vIt2px6se9fl2g6pwhPGydH67SlSXFB1l3G2ojb0aFCdH1FPxsAAAAA3VRV+9+MjIw2bNjg5+eXlZU1duxYVcGDkydP3rt3LygoKCsrSwghlUrff//9r776qrT6B0IIIbZEp2cM7XR0z+r/NSWl3bbuN8M1dFiRRZsL0beFT6dmN4IuiCfihpjhIuJO/jWQa/O3U28vvZHmOPzPdzu7NHOIubhFWH5ebEhry1ZCsP8NAAAAqGkquHYkk8nmzZsXExNTrOCBEMLExKRPnz4ffvihq6tr0VdK3P8TdevoUHHgL/vTbg5bZxnx6ZSMoUKI/64FJaUJ62ZB0U+EEBeSxdst05YmCWEnhHWnI/M6CSGEuD11fugFIYq8e3vq/JvC7q9rREmhq2Km/DhvyufUPwAAAACqg6ra8Faq2NhY1bY3R0fHcePGeXl56enp2djYNG/eXF+/lMtOJYcPH+4XVEmrL1zmAwAAAFRbh/t37tKlS7HGsLAwBwcHbUPFx8e/nlApKSlpaWnFLjktJ1QpKREAAAAAVAs2NjY2Njaa96/U/CcptMOayowHAAAAAJVIWtUTAAAAAIDXRF8Icbh/56qeBgAAAAAdFR8f/7cJJcnIyKisGQAAAACALtMXQpibm1f1NAAAAADUIBkZGavWbnnNg34+cSz13wAAAABUjfeGeb22sbbvDhSVXP8NAAAAALRhbW39GkZJTU1VfaD+GwAAAICagvUfAAAAAFUsODi40mO6u7uXbCT/AQAAAFD13NzcKjFaeHh4qe3sfwMAAABQU7D+AwAAAEDnBF1LfpRnoFQKiRBm0rzhHe1U7fn5+d8fT21oaSKRiIxnOVN72ejra5HUkP8AAAAA0DlPnuVkG9W++ijT2Vy/tez23Xt5QgghlOlp6ZZyZY5+i6uPnrW2MszPzyf/AQAAAFC9SYRQyIzq2ugVGOpFFLTuoKefnpVnbmpY19kxV/4sK09S19o8S/5c27Cc/wEAAACgcyRSydO7cYrEW8amdfILFQ4N6zk7NZMbW/18Mk6pZ2AgM7BMupKU+kzbsOQ/AAAAAHTOG42N+pgn+vu0zr4b83Efx8wC8SSvIEdPz7ltS3na46F1M3vUl3zZUanV5jdB/gMAAABABzWqa6sUEkuLOi2a2D/OlGcUKJ9LpLkyfRNTAxMr6z7tmubl5zdu3NjAwECrsJz/AQAAAKCLlEqlPF+eJ2SpOYXZUmmuTGpSS2ZYqDA2NZHnywsLC18iJvkPAAAAAJ2TnV9obGSYlJx460F2bXOTbKkwMdA3NJTK5aK+id7DhARjI6OXCMv+NwAAAAA6J/BK0qW8esuP3GlUz/zK9Xu5ckVeXkFGhjz5Qd7bdRUXwyOdnJ1eIizrPwAAAAB0jlwut27UPLNWzsMsYW8s2tdSZMvlhoV5ztbZoefPGRkbZz3Pyc2T29taaxWW/AcAAACAzpEIkSbXU+gbFaanWqWdSsu319PXzy0oCExO0tc3sLbRt7WxqZ30S1pSLxO7VpqHZf8bAAAAAJ1jrC8eJzx5npGeXSjSLNvWtbe1NK9d1962Z483rK0s0pIf2FwcbWvXom7+f7KTrmselvUfAAAAADqnt2Ntl5RHCoVCCGFtbW1t/b99bqamprevZD5OyjK9uKROp1kiaV/C41yTeh00CUv+AwAAAEDnWFhYWFhYlPrIxMSkWdtecVekyqQ1zuFL6jTpejPpFvkPAAAAgL8nExMTx7Y94q6I7EcbTDJvyhv30fBF8h8AAAAA1Y8qBXps45ApRL169TR8i/wHAAAAQLVkYmLSvHlzrV6h/hsAAACAmkK31n8MDAxsbGzMzc2NjY0lEklOTs7Tp09TUlJyc3OremoAAAAAXqHw8PDXMEoV5z8mJiaNGjXq3Llzpy5dndu2s2/SNC03LyMn963mTfSk0iOx8ebGhpbGRmmPHty+Hn3h/PkLFy7cuXMnMzOzaqcNAAAAoBK5u7u/noGqJv8xNTV1c3MbOsj7TYeWtdKzf5Dn/TMtPTnofEZOcKFCKYSInvmpiYHBO5t3CSGkEkkdYyMrE2PXrv8YMfwDBwNp2s0bp4OPHT58OD09vUrmDwAAAKA6et35T5MmTYYN9Xm/1z+s4xKfHg7JvXVkpUPdda5NlGW/olAq07Nz0rNzbqWm7Y2K1ZNKHKwseg95f/1nX9w8fWJ3QMDVq1eVynICAAAAAIAQrzP/kUqlo0aN+vrDibVCb6TO/SUx45kQItbcdHvzelrlLoUKZVxKWlxK2laZ/uiObRZt8jix89c1a9ZkZ2e/opkDAAAAeHX27t37SuMPHjxY/fk15T/9+vVb9PVc6+DLKR8ueCYvULf/0MYh1cjg5WLmygt+CY3YdCFyaJsuh0LHbVrm/69//auS5gsAAADgNRkzZsyrC/706dOiX195/mNgYDBv7tyPWnZ5NOmH5GfPiz6KsK4TaV27gvELFcpdl6/vuRqzYPRHv/brN/3LLxMSEioYEwAAAMBrUyxFeaVe7f0/DRs23Ldz9yil9YPZPxb+NfkRQuxtal9ZAxUqFHMOnthfYLjm150dOnSorLAAAAAA/k5eYf7Tpk2bwxu3Nt4QlLLxd2W+vNjTLJn+8XpWlTicQqncGRn9xZnIGavWent7SySSSgwOAAAA4G/gVeU/bm5u21b9U7l0e3b0bVFafYNI69q5epU/+oOMzBnHQv5v8dIBAwZUenAAAAAA1dorOf/TunXrAL/l2fM25Nx9XFafg41sX8XQQoiHTzMHbN6z9Xv/vLy84ODgl47TuXPn0aNH9+/fv0mTJlKpNDk5+fLlyzt37tyxY0d+fn4lTrjSpaen+/r6rl27tqonAgAAAGikIn+3l6XUO1UrP/9p3Ljxjh9WZ81ZK096UlafHH29KAuzSh/6f/Hl8tE79+9Ztkr++cTTp09r+7pUKvX39//oo4+2bt06cuTIGzduFBYWNm3a9K233po9e/bMmTN79uyZlpb2KmZeKbZv3x4TE1PVswAAAAC04ObmVonRwsPDS22v5PzH2Nh409r1htuPPi07+RFCZOnrZcn0KnfoYnLkBTMOn/7ph2XvD/Z+/LjMZaiS9PT0Zs6cOXr06OHDhx8/fryg4M9q3Tdu3Lhx40ZQUFDfvn0zMzNfzawrx+TJk6t6CgAAAIAuquQTOAu++67p4ctPT5WebKnl6Ovl6JWX/yiFqHj9gujEFN+Qa98vWSqTyTR/y9vbe+7cuR988MGRI0fUyY9afHz8unXrSrYDAAAAeNX8/f39/f0rEqEy8x9XV9cPWnRK23tcKEureFBEgVRSIC0vvylQKGTSSphbyN2HCbYNPT09NewvlUqnTp166NChI0eOaDVQvXr1lixZcvHixfPnz3/33Xfm5ualdnNxcVm1alVERMT58+e///57Ozu7kn2srKxmz569b9++gICATz75pEGDBiX7ODs7L1q0KDw8PCIiYvny5Q0bNiz6dPLkycVahBDNmjVbu3ZtRETEmTNnJk2aZGb2l/2HlpaWH330kUwms7e3X7FixYULFy5evLhs2bL69euX+oM0bdpU1S08PPyHH35wcnIq1sHGxsbX1zcsLOzChQtLly61t6+0WucAAACoySpY57nS8h+JRPLj4iWJfr9o0llPodR7UY5UWX44FTp78ZKy/o4vpnnz5q1bt/7222+1GqJfv35XrlwxNjb29/dfs2ZNs2bNoqKi2rRpU7SPvr7+V199FRwcXFhYuHjx4p9//tnBweHq1atDhw4t2q13797R0dEtWrQ4dOhQaGjogAEDoqKiZs+eXbTPrFmzzp07Z2lp+cMPPyxdutTMzCwqKmrBggV6/11SmzdvXrNmzYq+Mm7cuLNnz6anpy9YsOCXX37x8fEJCwtzcHBQd7C1tZ09e3afPn2OHTv2+PHj+fPnL1261NLSMioqqmvXrkVDSSSSadOmhYWFSaXSFStWrFixwsLCIiQk5Msvv1T/v9ijR49Lly61atVq2bJlP/zwg7m5+aVLl6jIBwAAgJcjl8v/+OMPX1/fy5cvX7ly5dtvvw0KCiosLHyJUJV2/ueLL75oeT0p4XGKJp2NCxXGBYpXfQRIJT07d86JsO8WLPhw/PgXdu7UqVNSUtKNGzc0j/+Pf/xj586dw4cPP3r0qKrl119/nTNnzpEjR9zc3B4+fKhqXLx48TvvvNOzZ8+4uDhVy5YtW0aMGLFt2zalUvn7778LIYyMjNasWbN69eqFCxeq+qxYsaJu3bpFV5PGjx8/ZcqULl263L59W9WyY8eODRs2ODk5lfV/gI+Pz48//jhgwIDz58+rWrZt27Z8+fJNmzZ5eXllZWWpGm1tbZcvX+7u7p6YmKhq2bVr182bNzdt2uTi4qL8b746a9asadOmDRgw4NKlS+qfd+XKlY6Ojqo+9evX37Zt21dfffXrr7+q40ycOPG3335r27btrVu3NP/dAgAAACkpKYsWLbKyshoxYkSLFi2EENevXz948OCJEydmz55tYWGhVbTKWf+pU6fOxyPeTw0I0rC/qbzAVP76jtAEx92t09atXr16L+zZoEGDx48fy+XFb2sti0QimTRp0qlTp44dO1a0fdWqVVKp9J133lF9tbW1nTBhgr+/vzr5UdmzZ8/evXu/+uor1cqJqamplZXVlStXivZJSEhQ52ONGjWaPXv2ggUL1MmPSlhY2NatW8ua5NSpU7dv3x4SEqJuUSgUP/74o7Ozs5eXl7rRyMho4cKF6uRHZePGjY6Ojq1bt1Z9NTU1nTp1qp+fnzr5Ubl69eqePXtUn7/88su7d+/u3r27aIdt27bdunVrzJgxZU0SAAAAKEkul69YsaJbt25ff/1127ZtDQ0NDQ0N27dv//XXX3fo0MHPz0/bk/mVk//4+PgY/+e0PDVdw/4mBYUu6c8qZWhNKJXKH89dmjJlygt7GhsbP3/+vFjjoEGDov9KvT5jZ2fXpUuXDRs2KP+6nS8zM3PXrl3q7GLo0KExMTEBAQHFIhcUFMyYMaN169YuLi5CiKdPn96+ffvzzz+3tS39ciQvLy9LS8stW7a8+Gf+r4YNG3bq1Om7774rNsO7d+9euHBh4MCB6paUlJSSp56Sk5MfPnzYtm1b1dcBAwZkZWWtXr26rOH09PTGjBnzr3/9q9gVSc+ePVu1alXR4QAAAIAXysrK+uqrrzw8PEreajNixAhzc/NDhw5pFbAS8h89Pb0PvAZnBJ3T6q1+D0vZKedoYznn7Z67xgx1sLKwqmWyZ+yw+f3fbF23Em5KPXf3gdsALwMDg/K75ebmmpqaFms8ffr08CIePHigPk1Uv379goKCiIiIkqFOnTrVpEkT1YgdOnQICQnJyMgo2e3hw4cxMTHt2rUTQsjl8vfee8/c3DwyMvK7776zsbEp1rlDhw4RERF5eXma/dBCCOHi4nL37t2EhISSj6Kjo4vWLcjJycnJySnZLTs7W32yqH379qGhoeVstaxfv76FhUVkZGTJRxERESXLJAAAAADlyMvL27Vr1yeffPL06dOSTz08PM6d0y4NqYTzP05OTs2eFiQ+zdL8FYVE8sTof6mIVCLp6+wwuUcnfan0xK27m8Iut6tnb25stO78pdb1bBd6vCXT09ty4fKuy9dfumaCUimO3E8aP378unXryul27969+vXrGxoaFs0xMjIyiqYuRS//MTMzq1+//pUrV5QlyjkYGBikp6fLZLL8/Pw6dercv3+/rEGfPHlSu3Zt9QTefPPNCRMmTJgw4bPPPtu4ceOaNWvu3r2relq7du0nT8q7WKkkMzMzBweH5OTkko9MTEzu3bunVbQ6deqUf/GrmZmZRCJRlXko9khPT8/Y2Fir4QAAAFBjRUdHHzhw4OLFi4WFhdbW1v369SvZp1WrVnfu3FmyZIlSqZw1a5YmYSsh/xn6ztDnR0Je3O+/FBLJulaNNjv/WaDZupbJP308nuXlfbnv6M2UJ3ZGeW4WGbLUPKmhzDgrJCDMfPlJIwcri0lvuI3t3G7cjj8Sn2mRaBW1IzIq4IMPfvnll3KWLy5dumRra+vi4lLqkk5J2dnZjx496tatW/lXrGZlZZVzMMvc3PzZs//tBszJyVm9evXq1avbt28/d+7cK1eueHt7nzx5UjVcWVvjyplhfHy8s7OzVm+V5fnz56XW7C7aQalUuru7X758uVJGBAAAAMqhUChKLkWUo6L73yQSyUiPgTnR8Zq/EtTQZotTA9UcG5rX3jZq8JHY2x/u3K+Xd29rl8hjb4YMb/h4a0jwmhNBg+snHugZFtD1Uu3CezP2H9184fLxyaNb2Fq/3FQfZmQmGZiUXwg7Pj7+xo0bvr6+GsZMSEgwNDRUlwcoy/Xr1zt06FCrVq2Sj8zMzFq2bBkdHV3yUWRkpI+Pz08//eTn56dqiYmJadOmjVSbm5FiY2MdHBwsLS01f6X8aOqzQKV6+PBhTk7OC38hAAAAQPlcXFxmzpy5evVqDw+P7Ozsw4cPl+xz/fr1hg0bzpo1S8PFH1Hx/KdFixYN5NKCjMwXdxVCCHGsgfUPbR0UEokQoraR4b/fH7w9ImpHePh3rrH+ba5viG/U+VjPMRfaz41ynhftPP5iu87Heq6Mc/i6ZdzKdlEHoq5N/u3Q6nf625sVP6KjoaD4hx07diynQ0FBwZIlS7y8vLy9vTUJ+Pjx42vXro0bN678bvv27evcuXPJC3AkEomvr+/9+/eL1XxTKyws3Lt3b9OmTf+cf1CQiYmJh4eHJnNTuX379o0bN+bMmVPBi6JUDh065OjoOHjw4LI6FBQU/Pbbb6NGjZLJZBUfDgAAADWciYnJBx98sH79+jp16pR8evDgwS5dumgVsKL5T/fu3Z+FXtWw831T44Xtm2fK/tx0t8izz6awyN0RV1a0jX5eoDcipOOpFKucwr9cCpSvkJ5/YjH6QvsrGbU3ul0+Hx+/9nz49x5vyfRe5u6gkLsPO//1Ns+SVDcrbdy48b333iu2YiORSJycnJycnNQFsgsLCxcsWNC7d++PP/646LKMTCabMGFCt27dVF/j4uJ++eWXJUuWFL0UVSKRvPPOO59++unMmTNVW/J69eo1f/78omUPZDKZh4eHupzA1atX58+fv2bNmpYtWxbNZ7p06TJlyhS90n4nSqXS19d3/PjxI0aMKDpDExOTKVOmtGzZsvzfRjGPHz9esWLF2rVri12K2rZt2wkTJqjif/XVV40bN54+fXrRFEhfX9/b27tv375aDQcAAIAazsDA4Ntvvz1x4kSvXr2KPQoICHj06JG2FYYrev6nZcuWWSFRGnZe36rRs/8mP/XrmLWvb//5f4KGN3hcKMSy2GYFyjIXKHILpRvvNHKt82yK451V0fpjO7Xr6+xw4HpcWf3Lkvgsy961afl9CgsLV6xYYWho+PPPP48cOXLHjh0xMTFyubxhw4ZvvPHG+++/f/fu3aJFFM6cOTN16tR169Y5Ojru378/OTm5bt26o0aN8vb2LrouNG/ePGtr6927dy9fvvzcuXNGRkZ9+vT5v//7v0WLFv3xxx+qPlKp9IMPPhg0aNDGjRuvXbsmk8m8vb3ffffdoUOHqjooFIq1a9f27t37jz/+WLt2rerSod69e8+ePfvQoUN6enqlHm0KDAxctGjRqlWrHB0djx49mpGR4ejoOGrUqDZt2pRaqK18ixcvdnR0DAgIWLx4sepOobfeemvy5Mn79u2TSqUKheLx48dffvnl5s2bHR0dt27d+ujRI3t7++HDh48ePXrSpEnaDgcAAICazMjIaPLkyQsXLoyKivLw8FAda1fdf/rgwQNfX18TExOtAkoyMjLMzc1fekKBe/fVnb5eqcFlpmftLad2b6X+umHEwEM3bl2Ov7S2w9URoR3T81+8XcpQqjjX59ynEa0tbDrMfKv72+u2aTtbqUQSMPDN9/q6a3LDaaNGjd55550+ffo0atRIT08vISEhIiLi999/v3jxYskjVs7OzpMmTerUqZOZmVlKSsrRo0fXrl1brOC1np7ekCFDhg8f7uzsnJeXd+XKlX/+85/FMhB9fX1PT08vLy8HB4f8/PywsLDt27ffvHmzaB+JROLj4+Pt7e3q6qpUKq9du7Z27dqwsDCFQqHq4O/vv2HDhmJ3rXbo0GHixIlt2rQxNjZ++PDhkSNHNm7cqK67YGdnN2nSpIULFxa7t0cIMWfOnGPHjoWGhhadgIeHx5gxYxwdHVUT2Lp1a3BwcNFfS9OmTSdMmNCrVy8LC4snT56cOHFi48aNDx48eOGvHQAAADVBRkbGqrVb3hvmZW1tLYQIDg52c3Mrq3N2dvaePXtCQkKSkpKEELa2tt26dRs6dGipB+xVwsPD3d3d1V9TU1O37w78fOLYiuY/Fw8ckUz64YXdnhrov+fePsnYUPXV1rRW2NTxTov+Ob9V9JN82bLYZhoO198+xbNu0uzo9n98+O7wf//25Hkp99WUb9OgPjN8vLWtIg0AAACgEmmV/6j5+/tLJJKZM2e+sGdZ+U9Fz/+YSzU65n6svrU6+RFCOFiZxz/JkBcWdrVKP5pY/JbPcpxLtWhaK7ugIC/k3sOODepqPV0hniuU2q6RAQAAANARWlW7Lqmi53/MJPqlXMRajIHsydtd37aqrW7o3axxZl5eP+emUnH+frYWd2I+K9DPVsh8XOrVMpANdHF6iSoI9SzMDQ0NX9wPAAAAgI7RvM51WSqa/+iJF1dVNnFstG7GRxJZ8bEGt2p8aN/OXIV2OUyhkG0d6SExqi+E+KxHJ63eFULI5fLZlVEJGgAAAEC1U9H8p5RyYyUE17X6+cDxoi0dG9ZtYF77P1ejB0sVBlJFbqEW2/AkyoKvD51xbtDKSKZ/+vY9LecrhrRyrOCSWU1Wq1athg0bSiSS5ORkzlABAACgEoWHh7+GUSqa/+QoX5ABKSRifWFe1Omwoo29mjWa1eeNVWcuDXtLYW+UlynXdBrGeoVm+nk/no/5so/91cdJf0TffPE7f9XS0qxkibNyjBs3btOmTUIIuVzu7Ox8586dcjovW7Zs9OjRQoh9+/Z99NFHJTu88cYb//nPf4QQsbGxQ4YMSU1NLSuUsbFxREREixYthBCrVq364osvyhl3/PjxixcvFkI8ePCg1AteJRLJhg0bVMXRk5OT3dzccnNzS/b58ccfR44cKYRISkrq3bu3OsORSqUjRoyYOnVqx44dVbcMKZXK+Pj4I0eOLF++/NatW+ogs2fP1mRRMiYmRn05EgAAAFC0VsErVdH6B8+ULygknWWon1ir+HmbO08ymltb6EklUU9rd7dK03w41zrPknMNFRKDjg3qXk1I1nq6QhhLRE6OplXjJBKJ+kIl1ZWm5fc3MzOzsbGxsbH54IMPSv37XiaTqTpYWlpKyt2G17Fjx2bN/iyL5+npWfTq0pKMjIxUYa2srErtoFQqf/311zp16tjY2Li4uIwdO7ZkHxcXl3HjxqniHDp0SJ386OnpzZ49e8OGDZ07d1ZfsSqRSJo1azZx4sRjx46NHDlSX19fPRNzDdSuXbvkBAAAAIBXraL5T1JhrpCW93e8TYP8MW0eSiV/2XL26OmzqMSU3s2bbLjTyKdBQi19TbbRCX2JcqFrzLb7DTo0qGtdy/huWsaL3/kriURiJpSZmZka9m/QoAgnIrwAACAASURBVMFbb72l/jps2DBTU1NNXjQwMNi+fXvDhg21naHarFmzZLI/a+s1a9asR48eLx1K5dSpU3v37lV9/v7779XJlYpUKv3666/NzMyEEJcuXVq+fLn60YQJExYuXKgqmpeSknLy5MlTp049evRItY2wcePGkydPNjIyUnXOzc3NKEKdahYUFBRt1/yfAAAAAKhEFc1/7iYmGDYsrw61adOC+W1j3238uGijQqlcdOzspO5ul9LrRKTXGdtEo2sxRzR6nC6XnUq2Gt+l3a4r119itrUNDeSZGXl5eRr279OnT9HLkZo1a9auXTsN323SpMns2bO1nqIQQog6der069evaMuUKVPKXy96ocLCwqVLl6ouPLWysvr444+LPm3VqpW3t7fqs5+fX2JiYtGhVR/Onz/frl27t956q3fv3q6urrNnz05LS8vKyho5cmRWVpaqz5o1a1yL+P7771XtFy9eLNquHgsAAAB4nSp6/icqKqpvj/Yp9x6X1cGwnsJAqvi5y9X2FpnfXHXKLfxzA1X4gwSlUPZxbLIktmB7l8jkXMPdD8vMoyRC9LZ98lHTewPPdu7SpJG1icmG0MsvMVv72qZJd+I17Kw69KL6HB8f7+DgIJVKhw8ffvbsWQ0jjB8/fseOHZr3Vxs6dKhq8efOnTuNGjXS09Pr169f48aN7969q22ooi5durR48eKFCxcKISZMmLBmzZr79+8LIaRS6ezZs42NjYUQFy5cUJ1QUqlTp46Li4sQoqCgYPLkyY8f//kPnZGRsWTJkq1bt7Zu3frBg/+lr8+ePVOlWOpuqg/5+fmPHj2qyOQBAADwNxYcHFzpMUs9U1TR/CckJMRs3tCUXw+U1UHfXCGEMJAqvmgRP6Be8tRLLieTrAqUEiHE5D2HDnw0csYfYsxF5ZoO1wbWS/S91vJhjlGxCHWN8ua6xDYyyRl63s3W3Gaxl/vYHfty5C84d1Qqt4b1Ig79pmHnnj179uzZUwiRmZn58ccfHzt2TAgxaNCgOXPmaLh9y8jIaPXq1T179lQvj2hIVURBCDFnzpyxY8e+/fbbZmZm3t7eK1eu1CpOMUqlcsWKFZ9++mnDhg0tLS1nzJihWtsZMWLE0KFDVX2+/PLLovXxatWqpf5cWFh8m2JCQkJCQkJFpgQAAACouLm5VWK0sqrJVXT/27Vr1/LrWUmNyrxRVFLkdh+n2lkBPS79u3tkL9s0E/3CpGfP5x46NadvTwfbRh+Ftw1Ns/jF7crydtFDGyS4WWZ0tHg6uH6if5sbG9wuxz0z/SCsvY15vX+/N/if58Jvp6a/3Gx7Nq53+bKmC0eDBg1SnfYJCgo6c+ZMUlKSEKJBgwYdOnR44btXr15VZRFt2rTR9pImGxsbVe2E1NTU48ePBwYGqtq9vLzKr4KgiZycnFWrVqk+Dxs2TFXPberUqaoDPMePHz9//nzR/unp6XK5XAihr68/bdo06hYAAACgWquEv6d3HA8ydm5SVgdF3l9OrZjJCnwaJRzuE/qvbpeFEAdvxE35PWiBR+/P3uy1O9FleGjH3x/WbWiSs3+w1REfq2amzw8l2L4f1uHfj1x93Lr908dj6t7DOyOiXm6qlibG7Uz0ixZrLodMJnv33XeFEHl5ecuWLcvPz9+9e7cQQk9Pb+LEiS98fe/evTt37hT/3VrWq1cvzec5fPhwQ0NDIURwcHBiYuLu3btVGUi3bt2aN2+ueZyyrFmzJi4uTghhZ2e3cOHCoUOHdu7cWQiRkpLyySefKBSKop1zcnIOHz6s+jx27Njz58+/++67FhYWFZ8GAAAAoK3o6Ojr11+mEIBaRfMfIcSu334z+0fXsp7K00s5ta8nUXay+vNkyPXElBH/2pNfUHDmszELB3oVmrZZfat5mvVHmXaTlt9s/szQdc4Aj5OTP2hoXnvIpoCL9x+/9N2lXi6OwUFBGhY/6NWrV7169YQQ169fj4yMFEKo8h8hxNChQ5s0aVL+60qlctKkSTdv3hRC6Ovrr127Vl05+oXUh45UIyYkJJw5c0YIUatWLXUx7orIycmZOHGi6hKkvn37rl69WtX+888/l5ocTp8+XX2Mx8XFZceOHVevXl25cqWNjU3FJwMAAABo7sCBAwcOlHn0RhOVkP9cuXIlpbGV1Mig1Kd5j0r/u7+uca6lwZ9neJ7l5a84FdZ91ebohOTPenQ6/dmYplbmdWubnpsydkaf7nfSMtzXbp1z8MTTXE3rtpXKu0WzNWvWaNhZfR4mMDBQtfxy/vz5+Ph4IYSent7gwYNfGCEjI+Obb75RnZlp1arV5MmTNSng5uTk1L17dyFEamqqunCCum714MGD1UWxK+LkyZNBQUFCCIlEYmtrK4RITk5eu3ZtqZ1jY2PfeOONixcvqlsaNGjw+eefX79+fenSpUUPCAEAAACvQl5eXmZmZmJi4sWLFy9cuJCYmKg+pqGtSsh/srOzd5wNrt2j9FMxObf1lKXd7iMRooftX24+TcvOWR8S8f62/7yxavOdJxkJmVndV21+99971py9mPTseQUn6WRjlR55QV2+rHwGBgbDhw8XQuTn5//225/1EgoKCpYuXar6rK5PUL49e/bs2bNH9dnPz+/tt99+4SuzZs1SrRRt375ddeJICBEQEFBQUCCEcHNzGzBggCZDl6+wsHDu3LnZ2dnqlmXLlpVTn+369evdu3f38fE5cuSIeoOctbX19OnTQ0ND7ezsKj4lAAAAoFRJSUkLFiwwMjI6cOBAYWFhYWHhgQMH9PX1582bl5KSom20Ssh/hBA7du40HuslkZVSTU6eJil4Wvoob9mlVsromvi0e4ef16/XsLO7u7uVlZUQIi4u7u7du0b/derUKVXO0KFDh6ZNm74wTmFh4TfffJOeni6EqFWrlvoW0bLUrl1bnSNt27ZNPW5mZmZoaKgQwsjISL0wVUFXrlxRV1a4evXqxo0by+9fUFCwZ8+efv36ubm5bdu27enTp6p2V1fXX3/9VXVgCQAAAKhc+fn5ixYt6tq1q1wuP3HihLW1tbW19YkTJ6RSadu2bf38/FTHOjRXOfnPgwcPdoSdthpSSoHtwmxJ7r3SR/FukCiTvvRxHi20tLNunJladAdXOVSFzlSfmzRpEhkZGf1fBw4cMDD4c5ufqjrCC928eXPSpEmqNZOOHTuWXzuhR48eDRo0UH0OCAiILqJNmzaq9kGDBpWfRGnuxo0bqg+xsbFPnjzR8K3IyMjRo0d37dr15MmTqpbevXt37NixUqYEAAAAFHXgwAF7e3svL69Lly4NHz78p59++umnn4YPHx4RETFixAhTU9ODBw9qFbBy8h8hxDfffPOkbwe9OmYlH2WGl35kpYFJrme9pMqaQFmMZfqrB/3j+3lzi15rU45WrVqprv0RQtSqVcuhiKZNm+rr/7nGNWrUKA2rUQcEBKhqwUkkEk9Pz3J6jho1Sn1GqGnTpkWHVheeNjc3r5QqCBUUExPz4Ycfqq5P1dPTU92RCgAAAFSuc+fOeXh4CCF69eo1aNAgAwMDAwODQYMGqf5i79+/f7HrW16o0vKfnJwc/1/W2o4p5U/zrCj9YlWw1cY3e1BLv7TjQZVnoIvThX2/q2q4aaJv376q3VzZ2dkpJaSmpqoWc1q2bNmpUydNAiqVynnz5qk2zpVTAsHc3Fydd6WmppYcWn2J6mvOf+zt7Vu2bFmyPTU1VX1kSPPqdgAAAIAm/P39lyxZcv/+fWdn57L6ODk53b17d8mSJf7+/hqGrbT8Rwixa9eu8/WMarVvUaw9L0GaFVXK0SAhRP96yaObPqzEORTTyKLOe/XMF36/QMP+6mt/hBAffvihbQl2dnaqatQSiWTGjBkahr1169Y333yjqmFQlj59+qg2v8XExNjY2JQcesiQIaolrMGDB5uZlbLO9ioYGBj89ttvYWFhn3zyiXrtS6VLly7t2rVTfdbwViUAAABAcxpu4NKwm0rpaclL+2TypGvnQgo+9su7n1BkRuLJIYPaHeSitMWPr1zi9j60T8yp/AP0Jgayfw3tP23Uu8+fa1o+rlWrVqqTNrm5ufv37y/ZQaFQbN269c033xRC9O7d297ePjExUZPIK1eu7Ny5s/pun5I+++wz1Qd1xbliwsLC7t+/37hxY9VFQNu3by/Zx9LSUn2fTzELFy7UcKpFzZ8//4033hBCrFu37ssvv9ywYcPhw4flcnn//v3nzp1rbGwshLhz546GZ6sAAAAADc2aNUsIMX369JiYmLZt25baJyYmpnHjxqqeGqrk/CctLe3djydsmTan4Jt1hUWKVmdd1392Vd+sbSkLIHWN8+a1vvnZRddC5Yuvx9GcvlS6wst9x8plly9f1vytQYMGqS7YOXr0aFlZ044dOxYvXmxtbW1lZdW7d2/V2Z4XKiws/Pbbb93d3a2trUs+bdmypSqnEkVu+ynm2bNnwcHB48ePF0IMHTp0z549Je9yNTMzU+dRxaxbt+4l8p9z584lJSWpKlw7Ojr6+/svXrxYqVSqzz5lZ2dPnDhRXQ4OAAAAqERdu3Y9ePBgqfmPUqkMCgrq2rWrVgErc/+bypkzZ6Zu+snSd7y+RW11o1IuHq41LswqPcMZ4/Dgc+c70iIPC5RKfenLp0P6Uul3/d+8smPLzz//rPlymLm5+bBhw1Sfd+zYUVa37Oxs9a0+77//via3mqrExMQsWLBAfX9OUepqCmfPno2IiCgrws6dO1UXqnp4eHToUPqFS5UrMDCwS5cuK1asUF+dJJFIVFNVKBSxsbFDhgw5fPjwa5gJAAAAaqCBAwcmJib+5z//Kflo8+bNWVlZXl5eWgWs5PUflcDAQJdWrf7v24kPpy9Tyv9c85E/kaYeMLQbkVvKJCTKhW1j7j03+f2BvapFqVRKNc4ritGTSme7v2F158bXa9dq9WLt2rV37Njx+++/CyHK/5v+559/Vq2lZGRkyGQyddHx/fv3q/IEdW3oYjZv3mxiYmJkZJScnFz0+tHY2Nj58+cLIYKDg8tJ2MLCwmbOnKmqBadKhFQuXryoer0cycnJxVrUk4yOji7nxXv37k2bNm39+vVeXl5t27atX7++RCJJTEw8deqU+ucti3pid+/eLX96AAAAQEmGhoa+vr5+fn5xcXEeHh5OTk6FhYVRUVGBgYEZGRm+vr7aXkQpycjIMDc3r/SJqmo9b/hsVsL05eqNcBKpaDrnuWnr0ssAyBWSCWFtd9ytL4S4PP1jm1om9ef/qO24xjL9ZQPd7wX+vnTp0lJXWgAAAABUuYyMjFVrt7w3zEt1PCQ4ONjNza2sznl5efv37w8NDVXdv9KoUaNu3bp5eXmVk/yEh4e7u//vetLU1NTtuwM/nzj2laz/CCGUSmVgYOCg5OSdm9YXrN6VefqSEEKpEPeWmzT6PNusfSkpkEyq3NLt8pu2abMiS6m2rIk29ey+e6vLvxbOL3WBDAAAAEB1ZGho6OPj4+Pj4+/vL5FIZs6c+dKhKv/8T1EXLlwYOG5U/EA3q+H9JDJ9IURhluTRRuPcB6VfFyMRYqzD/W1vRFhIyttVVcqLEomXi9PCTi1/mfd1WfUDAAAAAFR3WlW7LunV5j9CiOjo6CFjRq1VJpivnmHWra2QSvKTpHcXm5R1I5BUIvrVTan7eJrhoyXOtbNeGF8ikXRsUHfLsAE9ntx/f5DXgQMHKvgbAQAAAKCbZs2apVW165Jeef4jhMjJyVnyww9vfjQ67t0ejRdNNWxcLz9Zesev1tMQWZnvKHJqPz8a2u/spq5XOlo+LasSgq1pre8H9PZ3c145+ePZs2ZmZma+mp8AAAAAwN/Bqzr/U9LDhw+9Bnv37t37ow/Hu9eum3Xg7IM14c9vZtl65+mbl75iU0u/cFTTh6OaPrz73CQs1fzCE/OYTNOEHKN0uVEDq8bju7S3Tnn069oVc/ftK1oMDQAAAEC1Ex4e/hpGeX35j8rJkydPnjzZoEGDoUOHvvPjlIa5+ukRUSaNL5o0jZdIyyzX1qRWdpNa2e86KiRmDYRpu6gH5oeOXlg2duTNmzdf5+QBAAAAvApFa7W9Uq87/1F5+PDhypUrN2/e3KFDh25du3Zr5NnKuLaV2fPahplK+RNR8EwocoVQComh0K8l9C1zCi0ycmrdfpQfeujmmbObwsLCUlNTq2TmAAAAAKqvqsl/VDIzM1XLQUIIExMTKysrGxsbOzs7CwsLExMTiUSSm5vy9OnT5OTkpKSktLS0p0+fVuFsAQAAAFR3VZn/FJWdnZ2dnf3gwYOqnggAAACAvy1dyX8AAAAA1FjBwcGVHrPUM0XkPwAAAACqnpubWyVGK6ua3Ou4/wcAAAAAdAH5DwAAAIDqwd/f39/fvyIRyH8AAAAAVBsSiaQir3P+BwAAAIBOy8vLCwwMDA0NvXfvnhBixowZXbt29fLyMjQ01DYU+Q8AAAAA3ZWUlOTn52dra/vee++1atVKCHH9+vWDBw+ePn3a19fXzs5Oq2jkPwAAAAB0VF5enp+fX/fu3UeMGKFubN++ffv27QMCAvz8/JYsWaLVKhDnfwAAAADoqMDAQFtbW1XyExsb+9NPP61ZsyY2NlYIMWLECFtb28DAQK0Ckv8AAAAA0FEhISEeHh5CiNjY2Llz5x4/fjw4OHju3LmqFMjDwyM0NFSrgOx/AwAAAKBz/P39JRLJ/fv3VWd+jhw5IpfLVY/kcvmxY8ecnZ1btWp17969JUuWKJXKWbNmaRKW9R8AAAAAukipVGryqJxuJbH+AwAAAEDnqNZzpk+ffv369fbt2/ft2/fs2bOqJSCZTPb2228LIa5fv964cWMNV35UyH8AAAAA6KiuXbsePHiwffv2zs7O33333ZEjR4QQffv2dXZ2FkIcPHiwa9euWgUk/wEAAACgowYOHHjmzJldu3YNHz7c2dlZlfaoBAQEJCcnT58+XauA5D8AAAAAdJShoaGvr6+fn19cXJyHh0fR+0+Tk5N9fX21uvxHkP8AAAAA0GV2dnZLlizZv3//r7/+ev/+fSFEo0aNunXrNn36dG2TH0H+AwAAAEDHGRoa+vj4+Pj4qIpiz5w586VDUf8aAAAAQLWhVbXrklj/AQAAAFA9aFXqulSs/wAAAACoKVj/AQAAAFD1wsPDX8Mo5D8AAAAAqpi7u/vrGYj9bwAAAABqCvIfAAAAADUF+Q8AAACAmoLzPwAAAACqWHBwcKXHLPVMEfkPAAAAgKrn5uZWidHKqibH/jcAAAAANQX5DwAAAIDqwd/f39/fvyIRyH8AAAAAVBsSiaQir3P+BwAAAIBOy8vLCwwMDA0NvXfvnhBixowZ3bt39/T0NDAw0DYU+Q8AAAAA3ZWUlOTn52dvbz9q1KgWLVoIIWJiYg4dOnTq1KmvvvrKzs5Oq2jkPwAAAAB0VF5enp+fX+/evYcMGaJubNu2bdu2bffv37969epvvvnG0NBQ84DkPwAAAAB0VGBgYL169YomPypnzpzp06dP37598/LytMp/qH8AAAAAQEeFhIR4enqWbE9PT//kk0+2bduWnZ2tVUDWfwAAAADoHH9/f4lEcv/+fScnp5JP+/fvHxgYeODAgaCgoM6dO3t6erZq1UqTsKz/AAAAANBFSqVSCFFYWPjCbqqemmD9BwAAAIDOmTVrlhBi+vTp0dHRbm5uxZ4GBQVlZ2d7enp6enra29trHpb8BwAAAICO6tq1a2BgYMn8x9zcfP369QqFoqCgQKuA7H8DAAAAoKMGDhyYnp6+adOmYjvcevXqFRgYuGjRIlNTU60Csv4DAAAAQEcZGhr6+vr6+fnNmTNnwIABzs7OQoi4uLhDhw5lZWX5+vrKZDKtApL/AAAAANBddnZ2S5Ys2b9//969e+/fvy+EaNy4cffu3T09PQ0MDLSNRv4DAAAAQKcZGhr6+Pj4+PioimLPnDnzpUNx/gcAAABAtaF5qetSsf4DAAAAoHpQFcWuCNZ/AAAAANQUrP8AAAAAqHrh4eGvYRTyHwAAAABVzN3d/fUMxP43AAAAADUF+Q8AAACAmoL8BwAAAEBNwfkfAAAAAFUsODi40mOWeqaI/AcAAABA1XNzc6vEaGVVk2P/GwAAAICagvwHAAAAQPXg7+/v7+9fkQjkPwAAAACqDYlEUpHXOf8DAAAAQKcpFIqjR4+eOnXq9u3bCoXiiy++6NSpk7e3t5mZmbahyH8AAAAA6K5nz54tWbJEKpUOGTLE1dVVKpXevHkzKCho2rRps2bNat68uVbRyH8AAAAA6K7ly5c3bdp0/Pjx6pbWrVu3bt16//79fn5+y5Yts7Cw0Dwa538AAAAA6KgzZ87k5+ePGzeu5KOBAwe2bt06ICBAq4DkPwAAAAB0VEhISP/+/cuqeTBw4MCQkBClUql5QPa/AQAAANA5/v7+EokkKiqq1MUflWbNmuXl5S1atEhPT2/WrFmahGX9BwAAAIAuUiqVBQUF5XRQrQux/gMAAACgelOt53z77bdxcXE2Njal9omPjzc0NPT19dX8UiDWfwAAAADoKDc3t0OHDgkhTp8+vX///vz8/Pz8/P37958+fVoIERgY2L17d61uRGX9BwAAAICO6t+///Hjx3ft2uXp6fnJJ5/s379fCJGdnb1+/frjx49fu3Zt6dKlWgVk/QcAAACAjtLX1/f19b18+bJCoejdu3dqampqaupbb71lbGx84sQJX19fc3NzrQKS/wAAAADQXdbW1vPnzy8oKPDy8tLT09PT0/P09MzNzZ09e3bTpk21jcb+NwAAAAA6TSaTWVhYCCE6deokhLC3t3/pUOQ/AAAAAKoHT0/PCkYg/wEAAABQPbi4uFQwAud/AAAAANQUrP8AAAAAqHrh4eGvYRTyHwAAAABVzN3d/fUMxP43AAAAADUF+Q8AAACAmoL8BwAAAEBNwfkfAAAAAFUsMjKy0mO2b9++ZCP5DwAAAICqZ2ZmVonRnj17Vmo7+98AAAAA1BTkPwAAAABqCva/AQAAANBFSqVSoVC8sJtUKpVIJBrGJP8BAAAAoHNyc3N37NjRoEGDF/Z8+PDhyJEjjYyMNAlL/gMAAABA5xgZGdnb27/xxhsmJibldMvOzj516pSGyY/g/A8AAAAA3dS+fftidbGVSmVeXl7RlsjIyFLrXJeF/AcAAACALrK3t09LS8vPz1e3FBQU3Lp1S/01Pz8/LS3N3t5e85jkPwAAAAB0lKura1RUlPqrvr5+0RNBUVFRrq6uWgXk/A8AAAAAHdWkSZPIyMjk5GTVV6VSmZmZWadOHdXX7OxsrTa/CfIfAAAAADpLIpG888476q8KheLp06cWFhYvHZD9bwAAAACqB4VCkZiYWJEI5D8AAAAAdFpubu7p06ezsrIyMjKMjY0zMzMjIyPj4uJeIhT5DwAAAACdZmRk5ODgEBAQEB4enpSUtHv3biGEo6PjS4Qi/wEAAACg6xo0aPD+++8rlcqEhISePXtqW/ZAjfoHAAAAAKoBIyOjAQMGZGVlmZqavnQQ1n8AAAAAVBsVSX4E+Q8AAACAmoP8BwAAAEBNQf4DAAAAoKag/gEAAACAqvfs2bPXMAr5DwAAAIAq9tL1rLXF/jcAAAAANQX5DwAAAICagv1vAAAAAKrS3r17X2n8wYMHqz+T/wAAAACoSmPGjHl1wZ8+fVr0K/kPAAAAgKpULEV5pTj/AwAAAKCmIP8BAAAAUFOQ/wAAAACoKTj/AwAAAKCKBQcHV3pMd3f3ko3kPwAAAACqnpubWyVGCw8PL7Wd/W8AAAAAagryHwAAAADVVWRk5PLly0+ePKlhf/IfAAAAANVPampqQEDAlStXjI2NL168qOFbnP8BAAAAUJ0kJiaePXu2sLDQ3d09Li4uJycnISFBw3fJfwAAAABUD48fPw4NDVUoFD169LC3tw8JCTE0NIyNjR02bJiGEch/AAAAAOi6xMTEFStWFBYWCiHq1q177969mJiYkSNHNm3aND4+vlatWhrGIf8BAAAAoLtSU1OPHDmSm5s7fPhwGxsbVWNkZKRcLjc1NT1x4kTfvn01j0b+AwAAAEAXPX/+PCAgIC8vr3v37hYWFur2yMhImUzm6ur6+PFjExMTKysrzWOS/wAAAADQOadOnZo+fXq/fv1MTEwOHDhQ9FG7du1cXV2vXr167ty5GTNmaBWW/AcAAACAzrl27dqePXtKtm/bts3V1VUIkZ+f37x5c1tbW63Ccv8PAAAAgGpGLpdHRkYOGTJE2xfJfwAAAABUM7GxsZ6entou/gjyHwAAAADVS35+/u3bt7t27foS75L/AAAAAKhO4uLi3NzcXu5d8h8AAAAA1UZBQcGtW7e6dev2cq+T/wAAAACoNhQKRadOnV76depfAwAAANA5rVu3/uOPP0q229jYvNzJHxXyHwAAAAA6580333zzzTcrPSz73wAAAADUFKz/AAAAAKh64eHhr2EU8h8AAAAAVczd3f31DMT+NwAAAAA1BfkPAAAAgJqC/AcAAABATcH5HwAAAABVzHxCQKXHzNgwomQj+Q8AAACAqhf+4weVGM1t6r9LbWf/GwAAAICagvwHAAAAQPUQfv5Uqe15uTkaRiD/AQAAAFANhJ8/ZWBoVGp7bPRVDYOQ/wAAAADQdarkp03HLhq2l4X8BwAAAIBOq6zkR1D/DQAAAIAuCz934uief9vWrX/x+P6i7TExMd7vfejW/U2topH/AAAAANBRF88el2Q+njplcrH2yMhIkZ9dy7S2tgHZ/wYAAABAF108e1xkPHRp2aJYe2RkpEwmc3V1fYmYrP8AAAAA0Dkhp44GrF3q4tLqcmREsUft2rVzdXW9elXTmm9Fkf8AAAAA0DkxVy4tWuRXsn3btm3FVn7y8/NuXIlo26mbJmHZ/wYAAACgusrJfh64a2vLth007E/+vY/ebgAAIABJREFUAwAAAKBaysnOOrp/z4B3RhoYGGr4CvkPAAAAgGrp4rmTfTy8jU1qaf4K+Q8AAACAaub58+dJT7M//GK2qVkdrV4k/wEAAABQneTk5JwNv9JnyGhtkx9B/gMAAACgGpHL5cFnL/Qb/uFLJD+C+tcAAAAAdFCLNh127j9Wst3IuqH32M80L3hQDPkPAAAAAJ3TrXffbr37VnpY9r8BAAAAqClY/wEAAABQ9dym/vs1jEL+AwAAAKCKZWwY8XoGYv8bAAAAgJqC/AcAAABATUH+AwAAAKCm4PwPAAAAgCpmPiGg0mOWeqaI/AcAAABA1Qv/8YNKjFZWNTn2vwEAAACoKch/AAAAANQU5D8AAAAAagryHwAAAAA1BfkPAAAAAJ3j1sD4VXQm/wEAAABQU5D/AAAAANA5EolE884ymUzDnuQ/AAAAAHSOUqlUfVDvbSvng1wu1zAs+Q8AAACAmkK/qicAAAAAAKX4eflCzT9oiPUfAAAAADrn42lzXuLDC5H/AAAAANBFH0/7+uNpX2v4QUPkPwAAAABqCvIfAAAAADpHvaqj1YcXIv8BAAAAUFNQ/w34n/mnx5VsnNdrs1b9X+KV1zBEOa+8hiHKeuXvMUQ5r/w9hijrlb/HEOW8wu/21b1SY3+3AHQB6z/ACyiVZf5XWa+8hiHKeeXv/YP/7X+3r2EI/vn+lj84v9tXOqtyzD89rth/LxMFQAWQ/wAAAACoKch/AAAAANQUnP8BAAAAUPXcpv77NYxC/gMAAACgimVsGPF6BmL/G/ACEkmZ/1XWK69hiHJe+Xv/4H/73+1rGIJ/vr/lD87v9pXOCoAuY/0HAADgNaE6NlDlJBkZGebm5lU9DQAAAAA1SEZGxqq1W94b5mVtbf0ahktNTd2+O/DziWNZ/wEAAABQxYKDgys9pru7e8lG8h8AAAAAVc/Nza0So4WHh5faTv0DAAAAADUF6z8AAAAAdI5SqTwVcauRnbkQ4n5SRvkfJBJJ0/oanSNi/QcAAACAzsnPzzeWyusYS+sYS1s1rJOWlmZqoGzVsI6qxVgqNzVQqh6ZGiifPn2qYVjWfwAAAADoHIlE8jRXaWVlpfp6+XZKG3NzAwMD1ddLNxPN//s1Pz//8u0UDcOy/gMAAABAF9lbmJT6+YVfy0H+AwAAAEDnKJVKpVKpyddij8rH/jcAAAAAOkcikZy/dk/1+W5CmkwmE+LR3YS0JnUthRDnr91TKBRSqVTVkpSRo2FY8h+g0sw/Pa5Yy7xem7XqX+mvvIYhSn3l7zFE+a/wu9XxIXRzVn+PIXRzVtVxCAAv1NWlYctmDYQQLRzqx8Q/at7IroVDfYlEIoRQKBROTerKZLIWDvULCgqESNIwJvkPAAAAAJ2jVCqlUqm64IEQQl9f39DQUPVZKpXq6+sXfaohzv8AAAAA0DkSiaTorrakjBzVyk/Jr8V6lo/8BwAAAIAuehX139j/BgAAAEDnKJXKuPtJqsJudxPS6lmZ3rj9UF3/4NaD5IKCgv9v796j47zLO4E/78xII8mSLVvyPfElcRIICZdECWlCCCAuDduyOZRSYOtCUwrrdlvYtJvDbk63ZSkNZXe5BNoUlkIOdHsKZNP0LIWF1hTaJhCQuYXcjbFjJ45jS5Zs3UYazbt/yBaKrdivbUkz8nw+R0dn3ndePe8TKed4vud3efP5/OSZSqWSsaz8AwAA1JwkSVpaWqb2P/innkevfeG5U/sfPNk7eNHGNVP7H9zzo50Zy8o/AABALVrb2Ta1w8GajtaGhoapw7WdbVOHSZJkn/+W9Pf3t7e3z0W7AAAAM+rv77/t9jve8su/0NnZGRFbt27t6uqafkGpVHp4xxMveO55k4c/fGjHc85bO7X/2/TDY66c1NPT093dPXV44MCBv/7il353y9uM/wAAADUnSZKeR/a2tbVFxOP7+kulUstTB584cHjdyvaI6Hlkb7FYbGxsfHxf/9rONs8/BQAAFrBcLnf9lRuLxVxEXHzukojI5/NLmpfk87mIuP7KjZODPxefuySfzy+7cFXGsvIPAABQcwqFwpo1a2a9rOf/AAAA9cL4DwAAUH09PT3zcBf5BwAAqLLpe7XNKfPfAACAeiH/AAAA9cL8NwAAoJruvvvuOa1/ww03TL2WfwAAgGp661vfOnfFBwYGph/KPwAAQDUdE1HmlPU/AABAvZB/AACAeiH/AAAA9cL6HwAAoMra3/75Wa/Z/6lfOf6k/AMAAFRfz0d+bRardb37szOeN/8NAACoF8Z/AACAWvTOztdc943rNuzc0LF6XUT07n38BC+u/oW3ZKkp/wAAADXnnZ2v2Vb8522v+eebvvoHV1/yloh4ZNu/XnT5S57tRcay8g8AAFBzPnHgq11rm1//yOYNOzc8UvrXiOjd+/hkzpnxRcay8g8AAFCjOlev71i97gTDPsZ/AACAs1bPvbmv3XVe5zcLl11VaSue8o/LPwAAQI06sHfXMbPd2oqxa9cr7vqb3OvftONlLzP/DQAAOFscP/+t597ctm/lLv+5SueaddPfyljQ838AAICFoefe3L9/Y+NN7/n6J744dtlVldOoYPwHAACoUdPnv237Vu5DH2h8/0e3txV3PrKt0la0/xsAAHAWmZr/1nNv7kMfaPyLL4x1XX3OI9tm2BEuY0Hz3wAAgJo2Ne2t6+rTmfM2nfEfAACgRh3Yu+uYaW/h+acAAMBZadfOjXd94BUnmPZ20eUvadr2nR+uXpexoPwDAADUpG9ct+3n3/vnl970ygfPjQdj095d7d+/P+LYF0s/9eeP/MaNcflLspSUfwAAgFp0za3X37z8373k4HfiUxERS4+eP/7FVd+/f2+2mvIPAABQiz766XdFxE9Pdtnq37px759/OmNN+78BAAALWPbwE/IPAABQP8x/AwAAqq/r3Z+dh7vIPwAAQJX1f+pX5udG5r8BAAD1Qv4BAADqhfwDAADUC+t/AACAKtu6deus1+zu7j7+pPwDAABUX1dX1yxW6+npmfG8+W8AAEC9kH8AAIAFplwuv/GvHiuXy6f6g/IPAACwMOze1/u//vabu5/qHR8ff/LwxPj4+KlWsP4HAABYAHY/1dvz4M5XdF386O4Dw8MtaZKkaXqqRYz/AAAAtW73U7333b9j7fL2p/sOP2/ThoOHy+OV5DTqyD8AAEBN2/1U770/fKylkKxavrxj2bLyRJx3zopyubJ738FTLSX/AAAAtWv3vt5/+f4jazvbOzo7t+/cc87q5YNDQ0881fvmiwo99//kq7sn+kdOYRWQ/AMAANSo3fv6vvHdh9Z0tDc0FJe1t1+06fx7vvOD1ubG/kODF+X6mnLp1h/sevv/2TVcGstYUP4BAABq0e59fVu/ff/ajiXNTc1Lly5tbm4eHBpeumTxPd/5Qceytv6Bgb37DlQOPL53cOKz9z2Zsab8AwAA1JxyufyFr913zvKli1rbli5d2tLcPDg0dHhw8PDhweZi479863trVnb0D/Sn/XsjSYZLWafAyT8AAEAtetH5y586OLy8o2My/AwODh0+PHj48OGBQ4fSSvlfvr2tc9Wq1162LpdWsteUfwAAgJpTKBSuufzSVUtyD+zYPToyOj38DAwcGhg4NJ7kX3DhOVe86NLFBfsfAAAAC1yxWLz2ihc0x+B99z8yPDQ0LfwM9JcmfvFll3e94OLm5ua1LafwICD5BwAAqFGTEWjV4uSBHXsOH/5Z+HntS194+fOf29DQkMvl1i0pZC8o/wAAALWrWCy+5IrnX3Ru+859/QMD/ZPh5+rLL21sbIyIfD5/wbJC9gEg+QcAAKhpxWLxmq5Lf+756/vKheuvfeHVl19aLBan3r1q/eKWhqy55hSGigAAAKqiWCxeffmlm85duWLFiunhJyLWrlj2q0sWZawj/wAAAAtAU1PTunXrjj9fKBQKhay5xvw3AACgXhj/AQAAqq+np2ce7iL/AAAAVdbd3T0/NzL/DQAAqBfyDwAAUC/kHwAAoF5Y/wMAAFTZ1q1bZ73mjGuK5B8AAKD6urq6ZrHas+0mZ/4bAABQL4z/AAAANWf9762LmyMu2xH5d7fHN98Qh94Y8fL+KHwv4tGIhyO2RjzQEYveFq/5T/G6lY+/7PEsZY3/AAAA9UL+AQAA6oX8AwAA1J7xgzExlunCSrlvpC9jVfkHAACoPV++NB7+epYLv/nkPZt+b1PGqvIPAABQe8rDUZnIcuFEOjFUGspYVf4BAAAWhpFS9A+eUQX5BwAAWBju6Ym/vPuMKsg/AADAwpDLReHMnmAq/wAAADUsPY13npX8AwAA1LAkGf+lY7c3KKdx45ORJKdcTP4BAABq29AMIz37M20Odyz5BwAAqBfyDwAAUC/ObPcEAACAOZHGvr3xSHM0DKVDMfBwPBGRPhH7B+Lhp6PSH4MT8VhamagcfGL0qTTNuhWC/AMAANSeNI3/8ptxS0TEcBpfvDi+GEd2fPuTyfcjLoqDMfzp9EenUFX+AQAAas6uXacSazKz/gcAAKgXxn8AAIDq6+npmYe7yD8AAECVdXd3z8+NzH8DAADqhfwDAADUC/PfAACAavrgBz84p/VvvvnmqdfyDwAAUGXvf//756jyLbfcMv3Q/DcAAKBeyD8AAEC9kH8AAIB6If8AAAD1Qv4BAABqylfeec1Ht894Ppn0zq+cbmn5BwAAqBXbP3pNkrz2kzO99ZV3vja+nKZp+thHfvza001A8g8AAFArNr3rnvSxj1w9wztfufuT77jh+oiITf/mjVf/+NGZBohOTv4BAAAWlE0XXnLvg4+d1o/KPwAAQL2QfwAAgAVl+6M/vvriC07rR+UfAACgVm3/6DVHdnu7/oZ3fPLur0REbP/7L9x7yYWbTqteYRZ7AwAAOBPbP3rNBe++NyIuSN79ji+nn5g2ynP9J758d5IkERHv+HJ6/enVl38AAIBaseld96Tvmn7iXfekU6+v/0SafuLM6pv/BgAA1Av5BwAAqBfmvwEAAFV2yy23zM+N5B8AAKCabr755nm7l/wDAABU2datW7Nc1t3dfaoXH0P+AQAAqq+rq+vEF/T09JzexdPZ/wAAAKgX8g8AAFAv5B8AAKBeyD8AAJBdISJ95hdzYOenX//6T++cg8L2PwAAgOzKEcnR1+m01ywMxn8AAOA0CD8LkvwDAADUiH/6z+vXr1+/fv1179227b3XrV+/fv36E8+D2/np16/PcNkU898AAOBUnW/wZ268/NZdu26NiJ2ffv1N8aG7btxwsh/YcONdu248hRvIPwAAcErMfFvAzH8DAADqhfEfAADIzuDPvNhw4113zUlh+QcAADJKp32PiFdF/IM4NFt6enrm6OLp5B8AAMjo+Kgj/MyO7u7uObr4GNb/AAAA9UL+AQAA6oX5bwAAQDXdfffdc1r/hhtumHot/wAAANX01re+de6KDwwMTD+UfwAAgGo6JqLMKet/AACAeiH/AAAA9UL+AQAA6oX1PwAAQJVt3bp11mvO+JhU+QcAAKi+rq6uWazW09Mz43nz3wAAgHoh/wAAQEYfr3YD9ahSqaRHTT9/zGFG5r8BAEAmSfL8NE0jkmo3Ul9yuZ+N2ZTGxsbHJyKioSFfbGw8jWryDwAAZPGOJCls3Bg7dlS7kbpRKpVGR0ef2PtUabS0ZvWqSJLRwcOtzY0RcWCkVGxp7exYNloaa2woFIvFjDXNfwMAgCwak6ThD/6g2l3UjeHh4af39zY2Ni1rX9rR2TGRRjIxXmlftbf1vL2t56Xtq5N0ovfAgbHhod17nhweHs5Y1vgPAABkcXGSFJqaIsIUuPkwMjKy/Sc/GRoaTNO48MILik1N5dGhg4WOsXJLRNpeaF5RaXy0Pwqti5akuwYHh1paWrKUlX8AAOCk3hbRNJl/1qyJJ5+sdjt1IJfP//CHP3xy74pKpbJ8+fLW1taB/oMH990/cHg4ItLFLeVV56xeuqLYlDxeGmtubs5YVv4BAICTWhxRLBbXNzdHQ0MYApoPadrS3Ny+ZMnY2FhEjI6OPPTo9m0Da0cXvzAimh7fdcXATy44f2Lx4rbyRCX7H8P6HwAAOLF3RJyfJOfk83HXXaXXva7a7dSNSlqZmJhI07QScfDpJ55MV1XWX7Fhw9oNG9ZW1l25N1YN9D1dTnPjY+PZ46j8AwAAJ1aOKCZJIZ+PfD5paoply6rdUV1JknJ5Yqw00tS+slipHOo7dKjvULFSaVyyolwaGR8fHx8fzz4aZ/4bAACc2OKIpiRpyOcjnw9T4OZZLpcrl8ulsYnmwkjHRH5NQ2NEPDmWb24cGStXxsbGx8fHs/8l5B8AADiBt08u/kmSQi6X5HLR1DSZf5hzaUSlUqlUKmOl0XK+aVH/A7nly3cdWhoRqxc/3XLggXTRkrHRkfHx8STJmoDkHwAAOLHlk5u/TY7/TOaflpYYHh6NaKp2b2ezhkJDPp9fvHhxRNLa2lYaGU56v3FBa0dEVHp7Cw1NbYsXT1QmyhOV7DXlHwAAeDbviGiNaDpm/c/550dfX0QUq93e2SxJcmvXrFnWsaxSqezYsSNNK/lCYWhwcHTPvohoWrRoUWsc/ulPk1xSHh8vFLLmGvkHAACeTTmiLaIY0TKZfybnv5kCNw9aWxc99zkXDgwMRERry5HH++RWLs/lcjE5L25i4uiVrYsWLcpYVv4BAIBn0zC5+CfiZaVS7NwZH/xgRMQb3pA2NEQuF5WKXRDmSqFQ2LBhw+yXnfWKAABwtvjE0Rdvj3hexKWFwnnlcuudd/404rxq9lUf0jTNeKX9DwAAYBYlEZWIqY/jp7DgntOWPdVk5/mnAACQRRoRaTr5iVz+WaiM/wAAwEklz8w8pao1cvbq6emZh7vIPwAAcFJJRDpt/ttoNXs5G3V3d8/Pjcx/AwCAk0qOhp/J+W/yz0Il/wAAwEkl0wZ/IuLaqjXCmZF/AADgpKbW/3jaz8Jm/Q8AAJzUMeM/zLKtW7fOes0Z1xTJPwAAcFKNR/c/MP4zV7q6umax2rPtJmf+GwAAnFSjZ/6cHeQfAAA4qeIzn39KNaVnMBXR/DcAADipYsRYtXuoL2klKmOV4V3jhx4ZLT1VLu0vjz5dHuubGB+cGOubWLSxof3Slo4Xt3S8uCVpOIVQKv8AAMBJFY8+88f4zzzZ+dnen36mb/VrFzevami9oHHlq9sa2nOFRfmJ4cqDf7zvkvetPvzQ6FNfP/zQrfsal+c3bensePGiLGXlHwAAOKlVEf1Ht4Abr3IvdSJNll3RMrh9bN2bly5a1zh1+vCe8bG+icf/+mDvfUPjhyfaL2tJ8nHogZL8AwAAs+VXI245+tpGCPMhyceKl7e1ntf4wH99asUrWiNiaMfYwR+OLFrXmFbSlnUN6960Nt+Si4g9dw5UKln/KPY/AACALKaefyr/zIdF64uje8cXP7ep65PnPnH3QLGzsPE3lr3kbzde8K7OJRc3rXxl22T4iYjSwXLTioaMZeUfAADIYmrTMflnPix5QfHwo6WIyDUmizY2Lr+2teXcxohIx48NMaUD5ekT5E7M/DcAAMhiavznDHZfJrPG9sLgT47suVdc0TDWN1Eenjjwr8N7v3qoUkoPP1Jqu6g4+e7hh0ot8g8AAMyq9GjyMf4zTxqX5iuldHBHqbRvfNvv7G7bVGy/rPkF/33NWO/Ewx/Y1/6i5vNu7EgaojKWJpljjfwDAABZDMWR55/KP/OkuCL/rTfvXHpZS6TJBb+zfNWr2ibPNy7Jd33y3D139n/37bvX/NvFi5/XlL2m9T8AAJDF8NEXfdXsop5sfFtHcXnh4ltWLruypTJ67LTDc97Q/pz3LH/stgNNK05hUMf4DwAAZDH15NPRanZRT9ouLK64ru2xPzvQvLahPPyMYbehnWM//UzfyJ7xS963qvOaTE/+mST/AABAFsnR7y+rbh91Zd2b23u27K6MVoqdR3a47v/ByM7PHow01v/a0vYXNiVJcuIKx5B/AAAgIzu/zbskLvmjVd/59d1rb1iy/5tDO/+qr2Vtw/m/1dG2qXh69eQfAADIIpn2nfnTtKrhot9f/sB7nzrnl9ovee+q5jVZH3U6I/kHAACykHyqZmV327IrWhoW58+8lP3fAAAgC+M/1TQr4SfkHwAAyKY5Ik2tAFrgzH8DAIAsTnPBPRn19PTMw13kHwAAyKKx2g2czbq7u+fnRua/AQBAFhdVuwFmgfwDAABZ/Fq1G2AWyD8AAJCR3Q8WPOt/AACAKtu6deus15xxTZH8AwAA2Z11Q0Dpcc80Ov7MvOjq6prFas+2m5z5bwAAkF2p2g3MtiTiH6cdVin8zBvjPwAAkN1YtRuYA/O09fSZKhaLT//d3w1997vF9vZcPj984EB+zZpz3/nO8YmJ7EWedfwnnWY2up01x/QzY59VbD57P5rMqMabTJ+pZvsEAGZJpdoNzIHk6LS+Gh78KRaLuz70ocWHD606cKBwxx25v/zLFU88sX758u3veU86OJi9zsz5J03TZJra+biWHhd+ju+zis1n70eT2bs9jc7n2fQGarlPAOCMjUbsqXYPcyOJOL92w09jY+P2P/zDczs7hz/wp4Nf+r/5gYH8oYHRf/zHp9/9rgvWrt39kY80NmZ9Ou1CWv8z+Qmy2l2cSI23N2lBNAkAUJOGI15R7R7mzPZqN/AsisXino997PwLLjj0R3+UGxxMC4XHNm169MVXDeSSYrGp/0P/szOfH37ooYzVFlL+8cG93tR+4q39DgGAWTVc7QaeqQ4mlBSLxd233XZuZ8fQf3tvIZdU8vkdL73u0i996cWf//zg7/1+KUkaGouLd+7c9w//kLHgQso/zKKphSg+vp8hq3oA4Kx0/L/raUTE6Lw3ciK5yEUakUYcrnYrc6NYLD72/760fsmS0vve15DLVXL5HT//81fecUdLS8v4+PhFb3zjaCHf0FDIbX9sYnw8Y035Z67UeLSo/YUoNf4LnGJVDwCclZ5lU+ja+rd+ZaxcFssWxaJ8a/5IEDqLNDY23v/A91Zd99LdjZWGSmUil3v0Va++/OMfz+VyY2NjjY2NOz/84Y2/8qZCoZD2DyS5rLnG/tdzYqF8ducM+SsDwFmsO+KBiGURi3527hT2WZ5990Y0RRQjGiNyEUlcE9f0RV9f9O2P/aMxWorSaDpajnLEae1kUGOfax7f89OVK1f39e1PX/HyJ8oTT3/7+5d//GNJkpRKpWKxuPtjH3te1+WV97+/oVDYPTKy/HWvy1hW/pl9ws+Zm9ozberQrxQAmDd/EbEi4tsRV0X0RrRFxJHBld+ftU8k2yKaIlojkojkSJ458j3zPe5M7vx4+vGDcXAyBU197Yk9pbQ0FmO1FmlOycb1mz5z34NfHN/YM1iMlW//3f8wdvnR8LPnttvOW70q+eAH84XC0MTEvtf/0obnPncw2y7Y8s8sq/1P6rXfYTxzXKWWG67l3gCA03NLHJlKVoj4ScSOiJdP+9A88wNyHohYFFE8GmBmkivnJkePknTaFenRr8q0M9NNO0yOm4JXjnJvubc5mjcmGy9OLm6KpuakuSmavpx8uTd6+6KvL+37cfy4FKWFGIRufXj8wwefM3V42+7G23bHU6+eDD+rGz70P9JcMpLG/S+59rJbbx3PvP5n5vxzzEqGmv2EN2OfVWz+mFGLOLo4pKaazN5Prf1vUINNLtxfJgAwo1+PKEUcjlgekY84P2LNcZ+Y04jkpoi2iMURDRER8fUjozdbdm65/bzbj4zhPPOrklQiiS0Pbrn9kpkvmPza0rPl9itPdEEkseWbW25/xe2TzXyh9IWmpOlI8kmamqO5KWlafuvyv7/p7yeTVSEtFNLC0NeHFtzG3R/emT/+5Kv/96PfXLGi6aMfSXO5kUq67eeuedFtt0VEqVTKWPZZx39q9vPZMY3N2Ge1mn+2+9ZUk89261prcsYearDJhfXLBABOLBdRiihFpBEvitgTsWqmyzbv3xz7Zzhf7Chuvmfz1GHrOa0xMW14J43mpHnL97f87AeOGU5KIiJuuuemkRiZOjxec9q85WtbImJw82Drn7Y+o1pERIxURjZ/YPPt19wej0b8KOKOE/43Lyg/Wn7hgZ1fO69cPpTL3Xfli190222TK4KyVzD/DQAAIiJ+O6IUMRRROhpYlh39uLw74txpV37mc5/79c2bj6/Q29s7/XBwz7ErUoodxcHeEy1TaV3bGuMRuWnz3I7b2G0kRporzSPpSEQcyVdTV05+n4iI2Pz5zZ/73OdOcK8F6sANvzgasef+h08j/IT8AwAAk5ZEDEYMRzwR8b6Ir0dce/StqfAzHFGZtlrnVB0TkI43+MRgsaM4+PRJlvIPxmBHR0esPbojXTotJlVicP+RH9+8+WyLQFcsHo/S2Pefc+GrfvO3TyP8hOf/AADApCURSyLaInIRfxyRHl3dM6k/oi9iOGI4Ymgu2zhpRpq6rHm8OSZi6mtw3+DgvsGp8DNp8+bNm2caqqp9/3HDDLuN35K77yePPfaqa191euEnjP8AAMCkpRGtEeWIPRFPHh1N2X90wOfPtmx5xnqcbLstz6mRdCQqEUkck3nODu9eX75qSeXDO/PfHshFxFVLKn97ZZLPvzQiJiYmTi/8hPwDAACTFifJeEQ54sURhYaGV77lLbfdcUdjRGPExohX3n779G3Yrj15Pc7UVe2Vz7/wZ5MNx8Zmoab8AwAAERFvStPvbNpUKBTyhcLzu7r6Dx4cifh+RGvEYERjRPHo91+udqucNvkHAACOuOiSSxa3t0dEuVzu27+/IaIYMRrxYERrRGvEsohitZs8W/X09MzDXeQfAAA4Ysndd6dve1tE9D799Pe+9a2lSbI2TfdETET0RYxFjEf8SbWbPCt1d3fPz41Osv/b9CfW1yzkNFqJAAABz0lEQVRNzhZNzqKF0icAcIzkjjuGBgd79++vHN0CbmlELiIXMSj8LHzGfwAA4Bla77wzIv4mSSoRDRGFiIaIT1a7K2aF/AMAADN4k9kcZyPPPwUAAOqF/AMAANQL+QcAAKgX8g8AAFAv5B8AAKBeyD8AAEC9kH8AAIB6If8AAAD1Qv4BAADqhfwDAADUC/kHAACoF/IPAABQL2Yn/6RpWsUrs8tYc0E0mf3KBdHkKV1ZxVvPxS8TAIB5Y/wHAACoF/IPAABQL+QfAACgXsg/AABAvZB/AACAeiH/AAAA9UL+AQAA6oX8AwAA1Av5BwAAqBfyDwAAUC/kHwAAoF7IPwAAQL2QfwAAgHoh/wAAAPWicOK3kyRJ0zRLoYyXLZQrF0ST2a9cEE1mv3JBNAkAQA06Sf6JiCRJ5qEPAACAuWb+GwAAUC/kHwAAoF7IPwAAQL2QfwAAgHoh/wAAAPVC/gEAAOqF/AMAANQL+QcAAKgX8g8AAFAv5B8AAKBeyD8AAEC9kH8AAIB6If8AAAD1Qv4BAADqhfwDAADUi0K1GwAAAOrXgQMH5vN28g8AAFAdnZ2d83xH+QcAAKiO226/Y57vmPT398/zLQEAAKri/wOPBZw4gXTaFQAAAABJRU5ErkJggg==</image>
+                            <superclass>
+                                <class>InSight::IDockWidget</class>
+                                <class>QDockWidget</class>
+                                <class>QWidget</class>
+                                <class>QObject</class>
+                            </superclass>
+                            <abstractProperties>
+                                <visual isTopLevel="1" />
+                                <geometry isRelative="0">
+                                    <x>392</x>
+                                    <y>44</y>
+                                    <height>570</height>
+                                    <width>1109</width>
+                                </geometry>
+                            </abstractProperties>
+                            <properties>
+                                <property name="minimized">
+                                    <string>false</string>
+                                </property>
+                                <property name="statusTip" />
+                                <property name="toolTip" />
+                                <property name="whatsThis" />
+                                <property name="autoFillBackground">
+                                    <string>false</string>
+                                </property>
+                                <property name="windowModality">
+                                    <string>0</string>
+                                </property>
+                                <property name="floating">
+                                    <string>false</string>
+                                </property>
+                                <property name="styleSheet" />
+                                <property name="focus">
+                                    <string>false</string>
+                                </property>
+                                <property name="toolTipDuration">
+                                    <string>-1</string>
+                                </property>
+                                <property name="windowTitle">
+                                    <string>Viewport</string>
+                                </property>
+                                <property name="isActiveWindow">
+                                    <string>true</string>
+                                </property>
+                                <property name="focusPolicy">
+                                    <string>0</string>
+                                </property>
+                                <property name="accessibleDescription" />
+                                <property name="windowIconText" />
+                                <property name="windowFilePath" />
+                                <property name="tabletTracking">
+                                    <string>false</string>
+                                </property>
+                                <property name="maximized">
+                                    <string>false</string>
+                                </property>
+                                <property name="enabled">
+                                    <string>true</string>
+                                </property>
+                                <property name="windowOpacity">
+                                    <string>1</string>
+                                </property>
+                                <property name="fullScreen">
+                                    <string>false</string>
+                                </property>
+                                <property name="layoutDirection">
+                                    <string>0</string>
+                                </property>
+                            </properties>
+                            <identifyingProperties>
+                                <property name="accessibleName" />
+                                <property name="objectName">
+                                    <string>camera_dock_</string>
+                                </property>
+                            </identifyingProperties>
+                            <children>
+                                <element id="19a0c60e5dc" class="InSight::IDockWidgetTitleBar">
+                                    <superclass>
+                                        <class>QWidget</class>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>392</x>
+                                            <y>44</y>
+                                            <height>19</height>
+                                            <width>1109</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="minimized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="toolTip" />
+                                        <property name="whatsThis" />
+                                        <property name="autoFillBackground">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="windowModality">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="styleSheet">
+                                            <string>QWidget { background: rgb(219, 219, 219); border: 1px solid rgb(185,185,185); }</string>
+                                        </property>
+                                        <property name="focus">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTipDuration">
+                                            <string>-1</string>
+                                        </property>
+                                        <property name="windowTitle" />
+                                        <property name="isActiveWindow">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="focusPolicy">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="accessibleDescription" />
+                                        <property name="windowIconText" />
+                                        <property name="windowFilePath" />
+                                        <property name="tabletTracking">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="maximized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="windowOpacity">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="fullScreen">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="layoutDirection">
+                                            <string>0</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="accessibleName" />
+                                        <property name="objectName" />
+                                    </identifyingProperties>
+                                    <children>
+                                        <element id="19a0c60e5dd" class="QLabel">
+                                            <superclass>
+                                                <class>QFrame</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>392</x>
+                                                    <y>44</y>
+                                                    <height>19</height>
+                                                    <width>1034</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="openExternalLinks">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTip" />
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="text">
+                                                    <string>Viewport</string>
+                                                </property>
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="margin">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="frameWidth">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="frameShape">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="frameShadow">
+                                                    <string>16</string>
+                                                </property>
+                                                <property name="styleSheet">
+                                                    <string>QLabel { background-color : #007183; color : #F0F0F0; }</string>
+                                                </property>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="selectedText" />
+                                                <property name="focusPolicy">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="wordWrap">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowIconText" />
+                                                <property name="lineWidth">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="indent">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="hasSelectedText">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="scaledContents">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="midLineWidth">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="textFormat">
+                                                    <string>2</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName">
+                                                    <string>lbl_title_</string>
+                                                </property>
+                                            </identifyingProperties>
+                                        </element>
+                                        <element id="19a0c60e5de" class="QPushButton">
+                                            <superclass>
+                                                <class>QAbstractButton</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>1432</x>
+                                                    <y>44</y>
+                                                    <height>19</height>
+                                                    <width>19</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="default">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTip">
+                                                    <string>Dock/Undock window</string>
+                                                </property>
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoRepeat">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checkable">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="text" />
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="autoRepeatDelay">
+                                                    <string>300</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="flat">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="autoRepeatInterval">
+                                                    <string>100</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>11</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="windowIconText" />
+                                                <property name="down">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="autoExclusive">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checked">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoDefault">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName" />
+                                            </identifyingProperties>
+                                        </element>
+                                        <element id="19a0c60e5df" class="QPushButton">
+                                            <superclass>
+                                                <class>QAbstractButton</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>1457</x>
+                                                    <y>44</y>
+                                                    <height>19</height>
+                                                    <width>19</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="default">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTip">
+                                                    <string>Maximize window</string>
+                                                </property>
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoRepeat">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checkable">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="text" />
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="autoRepeatDelay">
+                                                    <string>300</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="flat">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="autoRepeatInterval">
+                                                    <string>100</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>11</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="windowIconText" />
+                                                <property name="down">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="autoExclusive">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checked">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoDefault">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName" />
+                                            </identifyingProperties>
+                                        </element>
+                                        <element id="19a0c60e5e0" class="QPushButton">
+                                            <superclass>
+                                                <class>QAbstractButton</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>1482</x>
+                                                    <y>44</y>
+                                                    <height>19</height>
+                                                    <width>19</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="default">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTip">
+                                                    <string>Hide window</string>
+                                                </property>
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoRepeat">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checkable">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="text" />
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="autoRepeatDelay">
+                                                    <string>300</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="flat">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="autoRepeatInterval">
+                                                    <string>100</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>11</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="windowIconText" />
+                                                <property name="down">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="autoExclusive">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="checked">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="autoDefault">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName" />
+                                            </identifyingProperties>
+                                        </element>
+                                    </children>
+                                </element>
+                                <element id="19a0c60e5e1" class="InSight::IGLWindow3D">
+                                    <superclass>
+                                        <class>InSight::IGLWindow</class>
+                                        <class>InSight::IGLWindowBase</class>
+                                        <class>QWidget</class>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>392</x>
+                                            <y>63</y>
+                                            <height>551</height>
+                                            <width>1109</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="minimized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="toolTip" />
+                                        <property name="whatsThis" />
+                                        <property name="autoFillBackground">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="windowModality">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="styleSheet" />
+                                        <property name="focus">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="toolTipDuration">
+                                            <string>-1</string>
+                                        </property>
+                                        <property name="windowTitle">
+                                            <string>Viewport 1</string>
+                                        </property>
+                                        <property name="isActiveWindow">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="focusPolicy">
+                                            <string>11</string>
+                                        </property>
+                                        <property name="accessibleDescription" />
+                                        <property name="windowIconText" />
+                                        <property name="windowFilePath" />
+                                        <property name="tabletTracking">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="maximized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="windowOpacity">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="fullScreen">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="layoutDirection">
+                                            <string>0</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="accessibleName" />
+                                        <property name="objectName">
+                                            <string>GLWindow</string>
+                                        </property>
+                                    </identifyingProperties>
+                                    <children>
+                                        <element id="19a0c60e5e2" class="QWidget">
+                                            <superclass>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>393</x>
+                                                    <y>64</y>
+                                                    <height>549</height>
+                                                    <width>1068</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="toolTip" />
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="windowIconText" />
+                                                <property name="windowFilePath" />
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName">
+                                                    <string>glContainer</string>
+                                                </property>
+                                            </identifyingProperties>
+                                            <children>
+                                                <element id="19a0c60e5e3" class="InSight::IQGLWidget">
+                                                    <superclass>
+                                                        <class>InSight::IQGLWidgetBase</class>
+                                                        <class>QGLWidget</class>
+                                                        <class>QWidget</class>
+                                                        <class>QObject</class>
+                                                    </superclass>
+                                                    <abstractProperties>
+                                                        <visual isTopLevel="0" />
+                                                        <geometry isRelative="0">
+                                                            <x>393</x>
+                                                            <y>64</y>
+                                                            <height>549</height>
+                                                            <width>1068</width>
+                                                        </geometry>
+                                                    </abstractProperties>
+                                                    <properties>
+                                                        <property name="minimized">
+                                                            <string>false</string>
+                                                        </property>
+                                                        <property name="statusTip" />
+                                                        <property name="toolTip" />
+                                                        <property name="whatsThis" />
+                                                        <property name="autoFillBackground">
+                                                            <string>true</string>
+                                                        </property>
+                                                        <property name="windowModality">
+                                                            <string>0</string>
+                                                        </property>
+                                                        <property name="styleSheet" />
+                                                        <property name="focus">
+                                                            <string>false</string>
+                                                        </property>
+                                                        <property name="toolTipDuration">
+                                                            <string>-1</string>
+                                                        </property>
+                                                        <property name="windowTitle" />
+                                                        <property name="isActiveWindow">
+                                                            <string>true</string>
+                                                        </property>
+                                                        <property name="focusPolicy">
+                                                            <string>0</string>
+                                                        </property>
+                                                        <property name="accessibleDescription" />
+                                                        <property name="windowIconText" />
+                                                        <property name="windowFilePath" />
+                                                        <property name="tabletTracking">
+                                                            <string>false</string>
+                                                        </property>
+                                                        <property name="maximized">
+                                                            <string>false</string>
+                                                        </property>
+                                                        <property name="enabled">
+                                                            <string>true</string>
+                                                        </property>
+                                                        <property name="windowOpacity">
+                                                            <string>1</string>
+                                                        </property>
+                                                        <property name="fullScreen">
+                                                            <string>false</string>
+                                                        </property>
+                                                        <property name="layoutDirection">
+                                                            <string>0</string>
+                                                        </property>
+                                                    </properties>
+                                                    <identifyingProperties>
+                                                        <property name="accessibleName" />
+                                                        <property name="objectName" />
+                                                    </identifyingProperties>
+                                                </element>
+                                            </children>
+                                        </element>
+                                        <element id="19a0c60e5e4" class="QScrollArea">
+                                            <superclass>
+                                                <class>QAbstractScrollArea</class>
+                                                <class>QFrame</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>1462</x>
+                                                    <y>64</y>
+                                                    <height>549</height>
+                                                    <width>38</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="verticalScrollBarPolicy">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="toolTip" />
+                                                <property name="whatsThis" />
+                                                <property name="autoFillBackground">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="widgetResizable">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="frameWidth">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="frameShape">
+                                                    <string>6</string>
+                                                </property>
+                                                <property name="frameShadow">
+                                                    <string>48</string>
+                                                </property>
+                                                <property name="sizeAdjustPolicy">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="horizontalScrollBarPolicy">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>11</string>
+                                                </property>
+                                                <property name="accessibleDescription" />
+                                                <property name="windowIconText" />
+                                                <property name="lineWidth">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="midLineWidth">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName">
+                                                    <string>scroll_area_</string>
+                                                </property>
+                                            </identifyingProperties>
+                                        </element>
+                                    </children>
+                                </element>
+                            </children>
+                        </element>
+                    </state>
+                </execution>
+            </ui>
+            <check type="identifying">
+                <PropertyVerification element-id="19a0c60e5db">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dc">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dd">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5de">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5df">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e0">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e1">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e2">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e3">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e4">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="screenshot">
+                <PropertyVerification element-id="19a0c60e5db">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dc">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dd">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5de">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5df">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e0">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e1">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e2">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e3">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e4">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+            </check>
+            <check type="content">
+                <PropertyVerification element-id="19a0c60e5db" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dc" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dd" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5de" disabled="true">
+                    <VerifyProperty name="checked" type="equal" />
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5df" disabled="true">
+                    <VerifyProperty name="checked" type="equal" />
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e0" disabled="true">
+                    <VerifyProperty name="checked" type="equal" />
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="text" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e1" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e2" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e3" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e4" disabled="true">
+                    <VerifyProperty name="enabled" type="equal" />
+                    <VerifyProperty name="statusTip" type="equal" />
+                    <VerifyProperty name="toolTip" type="equal" />
+                    <VerifyProperty name="whatsThis" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="geometry">
+                <PropertyVerification element-id="19a0c60e5db" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dc" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5dd" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5de" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5df" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e0" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e1" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e2" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e3" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0c60e5e4" disabled="true">
+                    <VerifyProperty name="height" type="equal" />
+                    <VerifyProperty name="width" type="equal" />
+                    <VerifyProperty name="x" type="equal" />
+                    <VerifyProperty name="y" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="subtree" />
+        </visual>
+    </Verification>
+</VerificationPoint>

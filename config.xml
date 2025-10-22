@@ -1,0 +1,14 @@
+<testconfig version="1.0">
+    <information>
+        <summary/>
+        <description/>
+    </information>
+    <passwords/>
+    <testsettings>
+        <imageSearchThreshold>98.662</imageSearchThreshold>
+        <imageSearchTolerant>true</imageSearchTolerant>
+        <imageSearchMaxScale>100</imageSearchMaxScale>
+        <imageSearchMultiscale>true</imageSearchMultiscale>
+        <imageSearchMinScale>53</imageSearchMinScale>
+    </testsettings>
+</testconfig>

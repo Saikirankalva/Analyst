@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<VerificationPoint version="5" type="Visual">
+    <Description />
+    <Verification object="camera_dock_GLWindow_InSight_IGLWindow3D">
+        <visual>
+            <ui version="1.0">
+                <execution>
+                    <state>
+                        <element id="19a0dba5d46" class="InSight::IGLWindow3D">
+                            <image type="PNG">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</image>
+                            <superclass>
+                                <class>InSight::IGLWindow</class>
+                                <class>InSight::IGLWindowBase</class>
+                                <class>QWidget</class>
+                                <class>QObject</class>
+                            </superclass>
+                            <abstractProperties>
+                                <visual isTopLevel="1" />
+                                <geometry isRelative="0">
+                                    <x>392</x>
+                                    <y>63</y>
+                                    <height>551</height>
+                                    <width>1109</width>
+                                </geometry>
+                            </abstractProperties>
+                            <properties>
+                                <property name="focus">
+                                    <string>false</string>
+                                </property>
+                                <property name="styleSheet" />
+                                <property name="windowModality">
+                                    <string>0</string>
+                                </property>
+                                <property name="statusTip" />
+                                <property name="minimized">
+                                    <string>false</string>
+                                </property>
+                                <property name="enabled">
+                                    <string>true</string>
+                                </property>
+                                <property name="windowIconText" />
+                                <property name="accessibleDescription" />
+                                <property name="toolTipDuration">
+                                    <string>-1</string>
+                                </property>
+                                <property name="whatsThis" />
+                                <property name="layoutDirection">
+                                    <string>0</string>
+                                </property>
+                                <property name="tabletTracking">
+                                    <string>false</string>
+                                </property>
+                                <property name="windowFilePath" />
+                                <property name="toolTip" />
+                                <property name="maximized">
+                                    <string>false</string>
+                                </property>
+                                <property name="focusPolicy">
+                                    <string>11</string>
+                                </property>
+                                <property name="windowOpacity">
+                                    <string>1</string>
+                                </property>
+                                <property name="fullScreen">
+                                    <string>false</string>
+                                </property>
+                                <property name="windowTitle">
+                                    <string>Viewport 1</string>
+                                </property>
+                                <property name="autoFillBackground">
+                                    <string>false</string>
+                                </property>
+                                <property name="isActiveWindow">
+                                    <string>true</string>
+                                </property>
+                            </properties>
+                            <identifyingProperties>
+                                <property name="accessibleName" />
+                                <property name="objectName">
+                                    <string>GLWindow</string>
+                                </property>
+                            </identifyingProperties>
+                            <children>
+                                <element id="19a0dba5d47" class="QWidget">
+                                    <superclass>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>393</x>
+                                            <y>64</y>
+                                            <height>549</height>
+                                            <width>1068</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="focus">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="styleSheet" />
+                                        <property name="windowModality">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="minimized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="windowIconText" />
+                                        <property name="accessibleDescription" />
+                                        <property name="toolTipDuration">
+                                            <string>-1</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="layoutDirection">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="tabletTracking">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="windowFilePath" />
+                                        <property name="toolTip" />
+                                        <property name="maximized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="focusPolicy">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="windowOpacity">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="fullScreen">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="windowTitle" />
+                                        <property name="autoFillBackground">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="isActiveWindow">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="accessibleName" />
+                                        <property name="objectName">
+                                            <string>glContainer</string>
+                                        </property>
+                                    </identifyingProperties>
+                                    <children>
+                                        <element id="19a0dba5d48" class="InSight::IQGLWidget">
+                                            <superclass>
+                                                <class>InSight::IQGLWidgetBase</class>
+                                                <class>QGLWidget</class>
+                                                <class>QWidget</class>
+                                                <class>QObject</class>
+                                            </superclass>
+                                            <abstractProperties>
+                                                <visual isTopLevel="0" />
+                                                <geometry isRelative="0">
+                                                    <x>393</x>
+                                                    <y>64</y>
+                                                    <height>549</height>
+                                                    <width>1068</width>
+                                                </geometry>
+                                            </abstractProperties>
+                                            <properties>
+                                                <property name="focus">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="styleSheet" />
+                                                <property name="windowModality">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="statusTip" />
+                                                <property name="minimized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="enabled">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="windowIconText" />
+                                                <property name="accessibleDescription" />
+                                                <property name="toolTipDuration">
+                                                    <string>-1</string>
+                                                </property>
+                                                <property name="whatsThis" />
+                                                <property name="layoutDirection">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="tabletTracking">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowFilePath" />
+                                                <property name="toolTip" />
+                                                <property name="maximized">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="focusPolicy">
+                                                    <string>0</string>
+                                                </property>
+                                                <property name="windowOpacity">
+                                                    <string>1</string>
+                                                </property>
+                                                <property name="fullScreen">
+                                                    <string>false</string>
+                                                </property>
+                                                <property name="windowTitle" />
+                                                <property name="autoFillBackground">
+                                                    <string>true</string>
+                                                </property>
+                                                <property name="isActiveWindow">
+                                                    <string>true</string>
+                                                </property>
+                                            </properties>
+                                            <identifyingProperties>
+                                                <property name="accessibleName" />
+                                                <property name="objectName" />
+                                            </identifyingProperties>
+                                        </element>
+                                    </children>
+                                </element>
+                                <element id="19a0dba5d49" class="QScrollArea">
+                                    <superclass>
+                                        <class>QAbstractScrollArea</class>
+                                        <class>QFrame</class>
+                                        <class>QWidget</class>
+                                        <class>QObject</class>
+                                    </superclass>
+                                    <abstractProperties>
+                                        <visual isTopLevel="0" />
+                                        <geometry isRelative="0">
+                                            <x>1462</x>
+                                            <y>64</y>
+                                            <height>549</height>
+                                            <width>38</width>
+                                        </geometry>
+                                    </abstractProperties>
+                                    <properties>
+                                        <property name="focus">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="styleSheet" />
+                                        <property name="windowModality">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="statusTip" />
+                                        <property name="lineWidth">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="minimized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="sizeAdjustPolicy">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="frameShape">
+                                            <string>6</string>
+                                        </property>
+                                        <property name="enabled">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="windowIconText" />
+                                        <property name="accessibleDescription" />
+                                        <property name="toolTipDuration">
+                                            <string>-1</string>
+                                        </property>
+                                        <property name="midLineWidth">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="whatsThis" />
+                                        <property name="layoutDirection">
+                                            <string>0</string>
+                                        </property>
+                                        <property name="tabletTracking">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="horizontalScrollBarPolicy">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="toolTip" />
+                                        <property name="windowFilePath" />
+                                        <property name="maximized">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="focusPolicy">
+                                            <string>11</string>
+                                        </property>
+                                        <property name="widgetResizable">
+                                            <string>true</string>
+                                        </property>
+                                        <property name="frameShadow">
+                                            <string>48</string>
+                                        </property>
+                                        <property name="windowOpacity">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="fullScreen">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="frameWidth">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="verticalScrollBarPolicy">
+                                            <string>1</string>
+                                        </property>
+                                        <property name="windowTitle" />
+                                        <property name="autoFillBackground">
+                                            <string>false</string>
+                                        </property>
+                                        <property name="isActiveWindow">
+                                            <string>true</string>
+                                        </property>
+                                    </properties>
+                                    <identifyingProperties>
+                                        <property name="accessibleName" />
+                                        <property name="objectName">
+                                            <string>scroll_area_</string>
+                                        </property>
+                                    </identifyingProperties>
+                                </element>
+                            </children>
+                        </element>
+                    </state>
+                </execution>
+            </ui>
+            <check type="identifying">
+                <PropertyVerification element-id="19a0dba5d46">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0dba5d47">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0dba5d49">
+                    <VerifyProperty name="objectName" type="equal" />
+                </PropertyVerification>
+            </check>
+            <check type="screenshot">
+                <PropertyVerification element-id="19a0dba5d46">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0dba5d47">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0dba5d48">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+                <PropertyVerification element-id="19a0dba5d49">
+                    <Algorithm description="Correlation" name="correlationcompare">
+                        <Parameter description="Threshold" name="threshold">0.8</Parameter>
+                    </Algorithm>
+                </PropertyVerification>
+            </check>
+            <check type="content" />
+            <check type="geometry" />
+            <check type="subtree" />
+        </visual>
+    </Verification>
+</VerificationPoint>
